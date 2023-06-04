@@ -15,3 +15,4 @@ Dotfiles for MacOS
 - Finder show Path Bar
 - Trackpad settings
 - Git (config, and SSH)
+- Alfred (turn off Spotlight shortcut and use for Alfred)
