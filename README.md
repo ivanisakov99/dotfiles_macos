@@ -14,6 +14,4 @@ Dotfiles for MacOS
 - Mission Control preferences
 - Finder show Path Bar
 - Trackpad settings
-- .zshrc
 - Git (config, and SSH)
-- Homebrew Install
