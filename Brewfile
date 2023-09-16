@@ -1,6 +1,4 @@
 tap "homebrew/bundle"
-tap "homebrew/cask"
-tap "homebrew/core"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Modern replacement for 'ls'
@@ -13,12 +11,8 @@ brew "httpie"
 brew "less"
 # Mac App Store command-line interface
 brew "mas"
-# Node version management
-brew "n"
 # Free (GNU) replacement for the Pico text editor
 brew "nano"
-# JavaScript package manager
-brew "yarn"
 # UNIX shell (command interpreter)
 brew "zsh"
 cask "alfred"

@@ -6,8 +6,6 @@ echo 'Hello from .zshrc'
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export HOMEBREW_CASK_OPTS="--no-quarantine"
 export NULLCMD=bat
-export N_PREFIX="$HOME/.n"
-export PREFIX="$N_PREFIX"
 
 # Change ZSH Options
 
@@ -17,7 +15,6 @@ alias ls='exa -laFh --git'
 alias exa='exa -laFh --git'
 alias bbd="brew bundle dump --force --describe"
 alias trail='<<<${(F)path}'
-alias rm=trash
 
 # Customise Prompt(s)
 PROMPT='
@@ -29,7 +26,6 @@ RPROMPT='%*'
 typeset -U path
 
 path=(
-  "$N_PREFIX/bin"
   $path
   "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 )
