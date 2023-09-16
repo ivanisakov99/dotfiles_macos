@@ -15,6 +15,7 @@ alias ls='exa -laFh --git'
 alias exa='exa -laFh --git'
 alias bbd="brew bundle dump --force --describe"
 alias trail='<<<${(F)path}'
+alias ftrail='<<<${(F)fpath}'
 
 # Customise Prompt(s)
 PROMPT='
@@ -30,6 +31,13 @@ path=(
   "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 )
 
+typeset -U fpath
+fpath=(
+  "$HOMEBREW_PREFIX/share/zsh/site-functions"
+  "$HOMEBREW_PREFIX/share/zsh-completions"
+  $fpath
+)
+
 # Write Handy Functions
 function mkcd() {
   mkdir -p "$@" && cd "$_"
@@ -38,3 +46,28 @@ function mkcd() {
 # Use ZSH Plugins
 
 # ... and Other Surprises
+
+# ZSH Completions
+## These are some (mostly) sane defaults, if you want your own settings, I
+## recommend using `compinstall` to choose them.  See 'man zshcompsys' for more
+## info about this stuff.
+
+# The following lines were added by compinstall
+
+zstyle ':completion:*' completer _expand _complete _approximate
+zstyle ':completion:*' group-name ''
+zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+zstyle ':completion:*' list-prompt '%SAt %p: Hit TAB for more, or the character to insert%s'
+zstyle ':completion:*' matcher-list '' 'm:{[:lower:]}={[:upper:]}' 'r:|[._-]=** r:|=**' 'l:|=* r:|=*'
+zstyle ':completion:*' menu select=long
+zstyle ':completion:*' select-prompt '%SScrolling active: current selection at %p%s'
+zstyle ':completion:*' use-compctl true
+zstyle ':completion:*:descriptions' format '%B%d%b'
+zstyle ':completion:*:messages' format '%B%d%b'
+zstyle ':completion::*' use-cache on
+zstyle :compinstall filename "$HOME/.zshrc"
+
+autoload -Uz compinit
+compinit
+
+# End of lines added by compinstall

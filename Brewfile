@@ -15,6 +15,8 @@ brew "mas"
 brew "nano"
 # UNIX shell (command interpreter)
 brew "zsh"
+# Additional completion definitions for zsh
+brew "zsh-completions"
 cask "alfred"
 cask "dropbox"
 cask "gitkraken"

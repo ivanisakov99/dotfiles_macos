@@ -7,6 +7,7 @@ if exists brew; then
 else
   echo "brew doesn't exist, continuing with install"
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  source "$HOME/.zprofile"
 fi
 
 # TODO: Keep an eye out for a different `--no-quarantine` solution.
@@ -16,3 +17,8 @@ fi
 #  https://github.com/Homebrew/homebrew-bundle/issues/474
 
 brew bundle --verbose
+
+echo "Setting up completions..."
+rm -f "$HOME/.zcompdump"
+chmod -R go-w "$HOMEBREW_PREFIX/share"
+chmod -R go-w "$HOMEBREW_PREFIX/share/zsh"
