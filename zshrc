@@ -7,8 +7,8 @@ export NULLCMD=bat
 # Change ZSH Options
 
 # Create Aliases
-#alias ls='ls -lAFh'
-alias ls='exa -laFh --git'
+alias ls='ls -GF'
+alias ll='ls -laGFh'
 alias exa='exa -laFh --git'
 alias bbd="brew bundle dump --force --describe"
 alias trail='<<<${(F)path}'
