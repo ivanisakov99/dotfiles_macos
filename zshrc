@@ -1,8 +1,5 @@
-echo 'Hello from .zshrc'
-
 # Set Variables
-
-# Syntax highlighting for man pages using bat
+## Syntax highlighting for man pages using bat
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export HOMEBREW_CASK_OPTS="--no-quarantine"
 export NULLCMD=bat
@@ -25,7 +22,6 @@ RPROMPT='%*'
 
 # Add Locations to $path Array
 typeset -U path
-
 path=(
   $path
   "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
@@ -40,7 +36,7 @@ fpath=(
 
 # Write Handy Functions
 function mkcd() {
-  mkdir -p "$@" && cd "$_"
+  mkdir -p "$@" && cd "$_" || return 1
 }
 
 # Use ZSH Plugins
