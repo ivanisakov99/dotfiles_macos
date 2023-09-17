@@ -15,6 +15,8 @@
     ~/.gitconfig:
     ~/.gitignore_global:
 
+    ~/.editorconfig:
+
     ~/.config/bat:
       create: true
 
