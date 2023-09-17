@@ -1,0 +1,11 @@
+# Global gitignore file - see `man gitignore` for details
+*.iml
+/.idea
+/.vscode
+/build
+*.DS_Store
+.rakeTasks
+rubocop.yml
+.gradle
+node_modules/
+package-lock.json

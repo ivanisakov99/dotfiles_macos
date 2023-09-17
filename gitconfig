@@ -1,3 +1,33 @@
 [user]
     name = Ivan Isakov
     email = 60196280+ivanisakov99@users.noreply.github.com
+[color]
+    ui = auto
+    diff = auto
+    status = auto
+    branch = auto
+[core]
+    editor = 'vim'
+    pager = less -FMRiX
+    excludesFile = ~/.gitignore_global
+[push]
+    default = simple
+[pull]
+    rebase = true
+[alias]
+    st = status
+    ci = commit
+    co = checkout
+    dag = log --graph --format='format:%C(yellow)%h%C(reset) %C(blue)\"%an\" <%ae>%C(reset) %C(magenta)%cr%C(reset)%C(auto)%d%C(reset)%n%s' --date-order
+    lg = log --color --graph --pretty=format:'%C(red)%h%C(reset) -%C(yellow)%d%C(reset) %s %C(green)(%cr) %C(bold blue)<%an>%C(reset)' --abbrev-commit
+[filter "lfs"]
+    process = git-lfs filter-process
+    required = true
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+
+# Other possible Git configurations.
+# - Set the default editor (nano, VS Code, etc.)
+# - Customize color output
+# - Create aliases (shortcuts for Git subcommands)
+# - Add endpoint shortcuts for commonly used URLs

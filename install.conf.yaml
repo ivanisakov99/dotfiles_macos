@@ -11,7 +11,10 @@
     ~/.zshrc:
     ~/.zshenv:
     ~/.zprofile:
+
     ~/.gitconfig:
+    ~/.gitignore_global:
+
     ~/.config/bat:
       create: true
 
