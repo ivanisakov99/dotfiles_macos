@@ -3,6 +3,8 @@ tap "homebrew/bundle"
 brew "bat"
 # Modern replacement for 'ls'
 brew "exa"
+# GitHub command-line tool
+brew "gh"
 # Distributed revision control system
 brew "git"
 # User-friendly cURL replacement (command-line HTTP client)

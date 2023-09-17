@@ -20,6 +20,10 @@
     ~/.config/bat:
       create: true
 
+    ~/.config/gh/config.yml:
+      create: true
+      path: gh/config.yml
+
 - create:
     - ~/Developer
 
@@ -34,4 +38,9 @@
       stderr: true
     - command: ./setup_macos_defaults.zsh
       stdout: true
+      stderr: true
+    - description: Setting up Github CLI
+      command: ./setup_github.zsh
+      stdout: true
+      stdin: true
       stderr: true
