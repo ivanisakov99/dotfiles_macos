@@ -4,6 +4,8 @@ export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export HOMEBREW_CASK_OPTS="--no-quarantine"
 export NULLCMD=bat
 
+source "$DOTFILES_DIR"/anyshrc.sh
+
 # Change ZSH Options
 
 # Create Aliases
