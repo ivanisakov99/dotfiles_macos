@@ -1,6 +1,10 @@
 #!/usr/bin/env zsh
 
-echo "\n<<< Starting ZSH Setup >>>\n"
+# Defensive programming
+set -o errexit  # exit on non-zero status code
+set -o nounset  # exit on uninitialised variables
+set -o pipefail # propagate non-zero status codes through pipes
+set -o xtrace   # Print commands and their arguments as they are executed
 
 # Installation unnecessary; it's in the Brewfile.
 

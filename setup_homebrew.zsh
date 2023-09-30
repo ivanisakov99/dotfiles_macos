@@ -1,6 +1,10 @@
 #!/usr/bin/env zsh
 
-echo "\n<<< Starting Homebrew Setup >>>\n"
+# Defensive programming
+set -o errexit  # exit on non-zero status code
+set -o nounset  # exit on uninitialised variables
+set -o pipefail # propagate non-zero status codes through pipes
+set -o xtrace   # Print commands and their arguments as they are executed
 
 if exists brew; then
   echo "brew exists, skipping install"
