@@ -1,14 +1,20 @@
 tap "homebrew/bundle"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
 # Modern replacement for 'ls'
 brew "exa"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
 brew "git"
+# Git extension for versioning large files
+brew "git-lfs"
 # User-friendly cURL replacement (command-line HTTP client)
 brew "httpie"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
 # Pager program similar to more
 brew "less"
 # Mac App Store command-line interface
@@ -19,9 +25,27 @@ brew "nano"
 brew "zsh"
 # Additional completion definitions for zsh
 brew "zsh-completions"
+# Application launcher and productivity software
 cask "alfred"
-cask "dropbox"
-cask "gitkraken"
+# Transfer files from and to an Android smartphone
+cask "android-file-transfer"
+# Web browser
+cask "firefox"
+# Web browser
 cask "google-chrome"
+# Software for Logitech devices
+cask "logi-options-plus"
+# Tool to control external monitor brightness & volume
+cask "monitorcontrol"
+# Move and resize windows using keyboard shortcuts or snap areas
+cask "rectangle"
+# Open-source code editor
 cask "visual-studio-code"
-mas "Snappy", id: 512617038
+mas "Keynote", id: 409183694
+mas "Microsoft Excel", id: 462058435
+mas "Microsoft PowerPoint", id: 462062816
+mas "Microsoft Word", id: 462054704
+mas "Numbers", id: 409203825
+mas "Pages", id: 409201541
+mas "The Unarchiver", id: 425424353
+mas "WhatsApp", id: 1147396723
