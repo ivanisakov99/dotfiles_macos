@@ -26,3 +26,5 @@ echo "Setting up completions..."
 rm -f "$HOME/.zcompdump"
 chmod -R go-w "$HOMEBREW_PREFIX/share"
 chmod -R go-w "$HOMEBREW_PREFIX/share/zsh"
+
+brew doctor
