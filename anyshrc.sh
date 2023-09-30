@@ -19,3 +19,35 @@ LS_COLORS_BOLD='no=00:fi=00:di=01;34:ln=01;36:pi=40;33:so=01;35:do=01;35:bd=40;3
 LS_COLORS_NORM='no=00:fi=00:di=00;34:ln=00;36:pi=40;33:so=00;35:do=00;35:bd=40;33;01:cd=40;33;01:or=40;31;01:ex=00;32:*.tar=00;31:*.tgz=00;31:*.arj=00;31:*.taz=00;31:*.lzh=00;31:*.zip=00;31:*.z=00;31:*.Z=00;31:*.gz=00;31:*.bz2=00;31:*.deb=00;31:*.rpm=00;31:*.jar=00;31:*.jpg=00;35:*.jpeg=00;35:*.gif=00;35:*.bmp=00;35:*.pbm=00;35:*.pgm=00;35:*.ppm=00;35:*.tga=00;35:*.xbm=00;35:*.xpm=00;35:*.tif=00;35:*.tiff=00;35:*.png=00;35:*.mpg=00;35:*.mpeg=00;35:*.avi=00;35:*.fli=00;35:*.gl=00;35:*.dl=00;35:*.xcf=00;35:*.xwd=00;35:*.ogg=00;35:*.mp3=00;35:*.wav=00;35:*.tex=00;33:*.sxw=00;33:*.sxc=00;33:*.lyx=00;33:*.pdf=0;35:*.ps=00;36:*.asm=0;33:*.S=0;33:*.s=0;33:*.h=0;31:*.c=0;35:*.cxx=0;35:*.cc=0;35:*.C=0;35:*.o=0;30:*.am=0;33:*.py=0;34:'
 MY_LS_COLORS=${MY_LS_COLORS:-LS_COLORS_BOLD}
 eval export LS_COLORS=\${"$MY_LS_COLORS"}
+
+######################### User functions #############################
+
+# Silently "git fetch" if there have been no fetches recently
+#
+# To enable this, set the "fetch.autofetch-interval" config option to
+# something recognised by `gdate -d`.
+#
+# For example:
+#     git config --global fetch.autofetch-interval '10 minutes ago'
+function __git_maybe_fetch() {
+  (
+    (# fork a background job
+      if [ -w . ] && git rev-parse --verify --quiet "@{upstream}" >/dev/null 2>/dev/null; then
+
+        if INTERVAL="$(git config fetch.autofetch-interval 2>/dev/null)"; then
+
+          TEST_FILE="$(git rev-parse --git-dir)/FETCH_HEAD"
+
+          MTIME="$(gstat -c %Y "$TEST_FILE" 2>/dev/null)"
+          TIME="$(gdate -d "$INTERVAL" +%s)"
+
+          if [ "${MTIME:-0}" -lt "$TIME" ]; then
+            touch "$TEST_FILE" 2>/dev/null &&
+              # _OLD_GIT_SSH="${GIT_SSH:-ssh}" GIT_SSH=_passwordless_ssh \
+              git fetch -q </dev/null >/dev/null 2>/dev/null
+          fi
+        fi
+      fi
+    ) &
+  )
+}

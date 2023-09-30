@@ -25,6 +25,8 @@
     required = true
     clean = git-lfs clean -- %f
     smudge = git-lfs smudge -- %f
+[fetch]
+    autofetch-interval = 10 minutes ago
 
 # Other possible Git configurations.
 # - Set the default editor (nano, VS Code, etc.)
