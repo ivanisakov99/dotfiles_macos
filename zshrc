@@ -17,10 +17,7 @@ alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
 
 # Customise Prompt(s)
-PROMPT='
-%1~ %L %# '
-
-RPROMPT='%*'
+source "$DOTFILES_DIR"/zsh.d/themes/default.zsh
 
 # Add Locations to $path Array
 typeset -U path
