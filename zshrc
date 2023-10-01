@@ -17,7 +17,13 @@ alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
 
 # Customise Prompt(s)
-source "$DOTFILES_DIR"/zsh.d/themes/default.zsh
+## Override ZSH_THEME to other themes (e.g. vcs_info, default, etc.)
+ZSH_THEME='vcs_info'
+source "$DOTFILES_DIR/zsh.d/themes/$ZSH_THEME.zsh"
+
+if [[ -n "$ENABLE_VCS_INFO" ]]; then
+  source "$DOTFILES_DIR/zsh.d/vcs_info.zsh"
+fi
 
 # Add Locations to $path Array
 typeset -U path
