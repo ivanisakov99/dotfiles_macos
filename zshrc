@@ -74,3 +74,4 @@ compinit
 # End of lines added by compinstall
 
 source "$HOMEBREW_PREFIX"/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source "$HOME"/.iterm2_shell_integration.zsh

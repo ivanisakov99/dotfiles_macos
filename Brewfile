@@ -35,6 +35,8 @@ cask "android-file-transfer"
 cask "firefox"
 # Web browser
 cask "google-chrome"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
 # Software for Logitech devices
 cask "logi-options-plus"
 # Tool to control external monitor brightness & volume
