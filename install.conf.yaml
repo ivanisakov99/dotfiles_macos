@@ -24,6 +24,8 @@
       create: true
       path: gh/config.yml
 
+    ~/.tmux.conf:
+
 - create:
     - ~/Developer
 
