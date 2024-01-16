@@ -24,6 +24,8 @@
     ~/.config/gh/config.yml:
       path: gh/config.yml
 
+    ~/.config/nvim:
+
     ~/.tmux.conf:
       path: tmux/tmux.conf
 
