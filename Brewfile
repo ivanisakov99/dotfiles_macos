@@ -26,6 +26,8 @@ brew "nano"
 brew "neovim"
 # Manage multiple Node.js versions
 brew "nvm"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # Terminal multiplexer
 brew "tmux"
 # Plugin manager for tmux
