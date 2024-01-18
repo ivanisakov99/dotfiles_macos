@@ -1,2 +1,1 @@
 require("ivanisa")
-print("hello")
