@@ -46,8 +46,6 @@
       command: ./setup_github.zsh
     - description: Setting up iTerm2 shell integration
       command: curl -L https://iterm2.com/shell_integration/zsh -o ~/.iterm2_shell_integration.zsh
-    - description: Setting up NeoVim
-      command: ./setup_nvim.zsh
 
 - link:
     ~/.local/bin/:
