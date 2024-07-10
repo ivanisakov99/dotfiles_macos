@@ -6,6 +6,7 @@ return {
     --- and read this: https://github.com/VonHeikemen/lsp-zero.nvim/blob/v3.x/doc/md/guides/integrate-with-mason-nvim.md
     { "williamboman/mason.nvim" },
     { "williamboman/mason-lspconfig.nvim" },
+    { "WhoIsSethDaniel/mason-tool-installer.nvim" },
 
     -- LSP Support
     { "neovim/nvim-lspconfig" },
@@ -89,6 +90,12 @@ return {
           local lua_opts = lsp_zero.nvim_lua_ls()
           require("lspconfig").lua_ls.setup(lua_opts)
         end,
+      },
+    })
+
+    require("mason-tool-installer").setup({
+      ensure_installed = {
+        "stylua",
       },
     })
 
