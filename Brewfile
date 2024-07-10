@@ -18,6 +18,8 @@ brew "httpie"
 brew "jq"
 # Pager program similar to more
 brew "less"
+# Package manager for the Lua programming language
+brew "luarocks"
 # Mac App Store command-line interface
 brew "mas"
 # Free (GNU) replacement for the Pico text editor
