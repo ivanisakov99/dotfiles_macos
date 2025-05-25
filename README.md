@@ -1,6 +1,35 @@
 # dotfiles_macos
 
-Dotfiles for MacOS
+Dotfiles for macOS
+
+## Prerequisites
+
+### Configure SSH keys
+
+Follow [GitHub's docs to generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+### Xcode Command Line Tools
+
+```sh
+xcode-select --install
+```
+
+### Cloning the Repo
+
+You can clone the repository wherever you want. (I keep it in ~/.dotfiles)
+
+```sh
+mkdir $HOME/.dotfiles && cd $HOME/.dotfiles
+git clone git@github.com:ivanisakov99/dotfiles_macos.git .
+```
+
+## Installation
+
+From the repo root folder run this to setup dotfiles:
+
+```sh
+./install.sh
+```
 
 ## References
 
