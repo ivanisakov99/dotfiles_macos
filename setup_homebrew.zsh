@@ -6,12 +6,13 @@ set -o nounset  # exit on uninitialised variables
 set -o pipefail # propagate non-zero status codes through pipes
 set -o xtrace   # Print commands and their arguments as they are executed
 
+source "$HOME/.zprofile"
+
 if exists brew; then
   echo "brew exists, skipping install"
 else
   echo "brew doesn't exist, continuing with install"
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-  source "$HOME/.zprofile"
 fi
 
 # TODO: Keep an eye out for a different `--no-quarantine` solution.
