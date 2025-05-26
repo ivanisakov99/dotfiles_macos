@@ -36,8 +36,6 @@
     - description: Setting up Homebrew
       command: ./setup_homebrew.zsh
       stdin: true
-    - description: Setting up ZSH
-      command: ./setup_zsh.zsh
     - description: Setting up macOS defaults
       command: ./setup_macos_defaults.zsh
     - description: Setting up Github CLI
