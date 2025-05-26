@@ -5,7 +5,7 @@
       stdout: true
       stderr: true
 
-- clean: [ '~' ]
+- clean: ["~"]
 
 - link:
     ~/.zshrc:
@@ -26,11 +26,13 @@
 
     ~/.tmux.conf:
 
+    ~/.Brewfile:
+
 - create:
     - ~/Developer
 
 - shell:
-    - [ git submodule update --init --recursive, Installing submodules ]
+    - [git submodule update --init --recursive, Installing submodules]
     - description: Setting up Homebrew
       command: ./setup_homebrew.zsh
       stdin: true

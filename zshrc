@@ -12,7 +12,7 @@ source "$DOTFILES_DIR"/anyshrc.sh
 alias ls='ls -GF'
 alias ll='ls -laGFh'
 alias exa='exa -laFh --git'
-alias bbd="brew bundle dump --force --describe"
+alias bbd="brew bundle dump --force --describe --global --no-vscode"
 alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
 
