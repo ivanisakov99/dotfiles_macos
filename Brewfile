@@ -30,6 +30,10 @@ brew "zsh-syntax-highlighting"
 cask "alfred"
 # Transfer files from and to an Android smartphone
 cask "android-file-transfer"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
+# OpenJDK distribution from Amazon
+cask "corretto"
 # Web browser
 cask "firefox"
 # Web browser
@@ -54,5 +58,7 @@ mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
 mas "Numbers", id: 409203825
 mas "Pages", id: 409201541
+mas "Prime Video", id: 545519333
 mas "The Unarchiver", id: 425424353
 mas "WhatsApp", id: 310633997
+mas "Xcode", id: 497799835
