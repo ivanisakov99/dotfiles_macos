@@ -1,10 +1,7 @@
-tap "homebrew/bundle"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
-# Modern replacement for 'ls'
-brew "exa"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
@@ -42,7 +39,7 @@ cask "iterm2"
 # JetBrains tools manager
 cask "jetbrains-toolbox"
 # Software for Logitech devices
-cask "logi-options-plus"
+cask "logi-options+"
 # Tool to control external monitor brightness & volume
 cask "monitorcontrol"
 # Move and resize windows using keyboard shortcuts or snap areas
@@ -58,4 +55,4 @@ mas "Microsoft Word", id: 462054704
 mas "Numbers", id: 409203825
 mas "Pages", id: 409201541
 mas "The Unarchiver", id: 425424353
-mas "WhatsApp", id: 1147396723
+mas "WhatsApp", id: 310633997
