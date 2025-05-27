@@ -73,5 +73,10 @@ compinit
 
 # End of lines added by compinstall
 
+autoload zmv
+alias 'zcp=noglob zmv -W -C'
+alias 'zln=noglob zmv -W -L'
+alias 'zmv=noglob zmv -W -M'
+
 source "$HOMEBREW_PREFIX"/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source "$HOME"/.iterm2_shell_integration.zsh
