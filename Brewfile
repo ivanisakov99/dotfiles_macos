@@ -18,6 +18,8 @@ brew "less"
 brew "mas"
 # Free (GNU) replacement for the Pico text editor
 brew "nano"
+# Manage multiple Node.js versions
+brew "nvm"
 # Terminal multiplexer
 brew "tmux"
 # UNIX shell (command interpreter)
