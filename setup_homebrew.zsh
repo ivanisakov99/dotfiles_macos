@@ -4,7 +4,7 @@
 set -o errexit  # exit on non-zero status code
 set -o nounset  # exit on uninitialised variables
 set -o pipefail # propagate non-zero status codes through pipes
-set -o xtrace   # Print commands and their arguments as they are executed
+#set -o xtrace   # Print commands and their arguments as they are executed
 
 source "$HOME/.zprofile"
 
