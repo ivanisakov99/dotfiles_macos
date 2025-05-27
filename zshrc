@@ -48,14 +48,10 @@ function mkcd() {
   mkdir -p "$@" && cd "$_" || return 1
 }
 
-# Use ZSH Plugins
-
-# ... and Other Surprises
-
-# ZSH Completions
-## These are some (mostly) sane defaults, if you want your own settings, I
-## recommend using `compinstall` to choose them.  See 'man zshcompsys' for more
-## info about this stuff.
+######################### Completion #################################
+# These are some (mostly) sane defaults, if you want your own settings, I
+# recommend using `compinstall` to choose them. See 'man zshcompsys' for more
+# info about this stuff.
 
 # The following lines were added by compinstall
 
