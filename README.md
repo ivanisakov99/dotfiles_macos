@@ -16,7 +16,7 @@ xcode-select --install
 
 ### Cloning the Repo
 
-You can clone the repository wherever you want. (I keep it in ~/.dotfiles)
+You can clone the repository wherever you want. (I keep it in `~/.dotfiles`)
 
 ```sh
 mkdir $HOME/.dotfiles && cd $HOME/.dotfiles
@@ -37,12 +37,12 @@ From the repo root folder run this to setup dotfiles:
 
 ## TODOs
 
-- Terminal Preferences
-- Change shell to ZSH
-- Dock Preferences
-- Mission Control preferences
-- Finder show Path Bar
-- Trackpad settings
-- Git (config, and SSH)
-- Alfred (turn off Spotlight shortcut and use for Alfred)
-- Snappy (turn off cmd+shift+4 for screenshots and use for Snappy)
+* Terminal Preferences
+* Change shell to ZSH
+* Dock Preferences
+* Mission Control preferences
+* Finder show Path Bar
+* Trackpad settings
+* Git (config, and SSH)
+* Alfred (turn off Spotlight shortcut and use for Alfred)
+* Snappy (turn off cmd+shift+4 for screenshots and use for Snappy)
