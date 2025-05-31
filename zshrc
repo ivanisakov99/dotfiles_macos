@@ -12,6 +12,19 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" # This loads nvm bash_completion
 
 # Change ZSH Options
+setopt ALWAYS_TO_END           # Push that cursor on completions.
+setopt AUTO_NAME_DIRS          # Change directories to variable names
+setopt AUTO_PUSHD              # Push directories on every cd
+setopt NO_BEEP                 # Self explanatory
+
+setopt EXTENDED_HISTORY        # Store time in history
+setopt HIST_EXPIRE_DUPS_FIRST  # Unique events are more useful to me
+setopt HIST_VERIFY             # Make those history commands nice
+setopt INC_APPEND_HISTORY      # Immediately insert history into history file
+HISTSIZE=16000                 # Spots for duplicates/uniques
+SAVEHIST=15000                 # Unique events guaranteed
+HISTFILE="$HOME/.history"
+setopt histignoredups          # Ignore duplicates of the previous event
 
 # Create Aliases
 alias ls='ls -GF'
