@@ -16,7 +16,6 @@ export NVM_DIR="$HOME/.nvm"
 # Create Aliases
 alias ls='ls -GF'
 alias ll='ls -laGFh'
-alias exa='exa -laFh --git'
 alias bbd="brew bundle dump --force --describe --global --no-vscode"
 alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
