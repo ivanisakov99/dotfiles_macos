@@ -26,6 +26,8 @@ brew "nano"
 brew "nvm"
 # Terminal multiplexer
 brew "tmux"
+# Plugin manager for tmux
+brew "tpm"
 # UNIX shell (command interpreter)
 brew "zsh"
 # Additional completion definitions for zsh
