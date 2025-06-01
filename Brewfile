@@ -2,6 +2,10 @@
 brew "bat"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Collection of GNU find, xargs, and locate
+brew "findutils"
+# Command-line fuzzy finder written in Go
+brew "fzf"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
