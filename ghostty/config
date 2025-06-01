@@ -1,0 +1,6 @@
+font-size = 11
+font-feature = -calt, -liga, -dli
+
+cursor-style = block
+cursor-style-blink = true
+shell-integration-features = no-cursor

@@ -7,7 +7,7 @@
       stdout: true
       stderr: true
 
-- clean: ["~", "~/.local/bin"]
+- clean: ["~", "~/.config", "~/.local/bin"]
 
 - link:
     ~/.zshrc:
@@ -28,6 +28,8 @@
       path: tmux/tmux.conf
 
     ~/.Brewfile:
+
+    ~/.config/ghostty:
 
 - create:
     - ~/Developer
