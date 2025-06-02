@@ -13,8 +13,6 @@
     ~/.config/gh/config.yml:
       path: gh/config.yml
 
-    ~/.config/ghostty:
-
 - create:
     - ~/Developer
 

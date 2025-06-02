@@ -19,5 +19,7 @@ in
     ".config/nvim".source = mkDotfilesSymlink "nvim";
 
     ".Brewfile".source = mkDotfilesSymlink "Brewfile";
+
+    ".config/ghostty".source = mkDotfilesSymlink "ghostty";
   };
 }
