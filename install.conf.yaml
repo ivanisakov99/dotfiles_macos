@@ -10,8 +10,6 @@
 - clean: ["~", "~/.config", "~/.local/bin"]
 
 - link:
-    ~/.config/gh/config.yml:
-      path: gh/config.yml
 
 - create:
     - ~/Developer
@@ -26,5 +24,3 @@
       command: ./setup_homebrew.zsh
     - description: Setting up macOS defaults
       command: ./setup_macos_defaults.zsh
-    - description: Setting up Github CLI
-      command: ./setup_github.zsh

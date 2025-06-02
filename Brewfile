@@ -1,5 +1,3 @@
-# GitHub command-line tool
-brew "gh"
 # Mac App Store command-line interface
 brew "mas"
 # Manage multiple Node.js versions
