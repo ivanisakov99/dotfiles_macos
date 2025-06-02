@@ -22,5 +22,3 @@
       command: ./setup_nix.sh
     - description: Setting up Homebrew
       command: ./setup_homebrew.zsh
-    - description: Setting up macOS defaults
-      command: ./setup_macos_defaults.zsh
