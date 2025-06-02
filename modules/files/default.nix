@@ -11,5 +11,7 @@ in
 
     ".gitconfig".source = mkDotfilesSymlink "gitconfig";
     ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
+
+    ".editorconfig".source = mkDotfilesSymlink "editorconfig";
   };
 }

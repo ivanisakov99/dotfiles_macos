@@ -10,8 +10,6 @@
 - clean: ["~", "~/.config", "~/.local/bin"]
 
 - link:
-    ~/.editorconfig:
-
     ~/.config/gh/config.yml:
       path: gh/config.yml
 
