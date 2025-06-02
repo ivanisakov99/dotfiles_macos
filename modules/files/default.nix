@@ -13,5 +13,7 @@ in
     ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
 
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
+
+    ".tmux.conf".source = mkDotfilesSymlink "tmux/tmux.conf";
   };
 }

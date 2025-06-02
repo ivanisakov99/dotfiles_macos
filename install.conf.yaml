@@ -15,9 +15,6 @@
 
     ~/.config/nvim:
 
-    ~/.tmux.conf:
-      path: tmux/tmux.conf
-
     ~/.Brewfile:
 
     ~/.config/ghostty:
