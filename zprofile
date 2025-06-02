@@ -1,7 +1,7 @@
 BREW_PREFIX=
 
 if [[ "$(uname)" = *Darwin* ]]; then
-  if [[ "$(uname -p)" =~ "arm" ]]; then
+  if [[ "$(uname -p)" = *arm* ]]; then
     BREW_PREFIX="/opt/homebrew"
   else
     BREW_PREFIX="/usr/local"
