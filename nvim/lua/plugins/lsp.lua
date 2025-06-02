@@ -84,6 +84,8 @@ return {
       ensure_installed = {
         "lua_ls",
         "taplo",
+        -- nix flake archive
+        "nil_ls",
       },
       handlers = {
         lsp_zero.default_setup,
@@ -93,6 +95,9 @@ return {
         end,
         taplo = function()
           require("lspconfig").taplo.setup({})
+        end,
+        nil_ls = function()
+          require("lspconfig").nil_ls.setup({})
         end,
       },
     })

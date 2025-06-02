@@ -38,6 +38,10 @@
 
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
+    - description: Installing Nix
+      command: ./install_nix.sh
+    - description: Setting up Nix Darwin
+      command: ./setup_nix.sh
     - description: Setting up Homebrew
       command: ./setup_homebrew.zsh
     - description: Setting up macOS defaults
