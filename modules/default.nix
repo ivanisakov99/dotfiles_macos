@@ -4,5 +4,7 @@
     ./constants
     ./packages
     ./files
+
+    ./bat
   ];
 }

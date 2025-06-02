@@ -15,8 +15,6 @@
 
     ~/.editorconfig:
 
-    ~/.config/bat:
-
     ~/.config/gh/config.yml:
       path: gh/config.yml
 
