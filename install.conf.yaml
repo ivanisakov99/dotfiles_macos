@@ -10,9 +10,6 @@
 - clean: ["~", "~/.config", "~/.local/bin"]
 
 - link:
-    ~/.gitconfig:
-    ~/.gitignore_global:
-
     ~/.editorconfig:
 
     ~/.config/gh/config.yml:

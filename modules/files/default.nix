@@ -8,5 +8,8 @@ in
     ".zshenv".source = mkDotfilesSymlink "zshenv";
     ".zprofile".source = mkDotfilesSymlink "zprofile";
     ".zshrc".source = mkDotfilesSymlink "zshrc";
+
+    ".gitconfig".source = mkDotfilesSymlink "gitconfig";
+    ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
   };
 }
