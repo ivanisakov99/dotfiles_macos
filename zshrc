@@ -45,6 +45,7 @@ fi
 # Add Locations to $path Array
 typeset -U path
 path=(
+  "$HOME/.nix-profile/bin"
   $path
   "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 )
