@@ -15,5 +15,7 @@ in
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
 
     ".tmux.conf".source = mkDotfilesSymlink "tmux/tmux.conf";
+
+    ".config/nvim".source = mkDotfilesSymlink "nvim";
   };
 }
