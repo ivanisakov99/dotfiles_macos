@@ -1,43 +1,11 @@
-# GNU File, Shell, and Text utilities
-brew "coreutils"
-# Collection of GNU find, xargs, and locate
-brew "findutils"
-# Command-line fuzzy finder written in Go
-brew "fzf"
 # GitHub command-line tool
 brew "gh"
-# Distributed revision control system
-brew "git"
-# Git extension for versioning large files
-brew "git-lfs"
-# User-friendly cURL replacement (command-line HTTP client)
-brew "httpie"
-# Lightweight and flexible command-line JSON processor
-brew "jq"
-# Pager program similar to more
-brew "less"
-# Package manager for the Lua programming language
-brew "luarocks"
 # Mac App Store command-line interface
 brew "mas"
-# Free (GNU) replacement for the Pico text editor
-brew "nano"
-# Ambitious Vim-fork focused on extensibility and agility
-brew "neovim"
 # Manage multiple Node.js versions
 brew "nvm"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
-# Terminal multiplexer
-brew "tmux"
 # Plugin manager for tmux
 brew "tpm"
-# UNIX shell (command interpreter)
-brew "zsh"
-# Additional completion definitions for zsh
-brew "zsh-completions"
-# Fish shell like syntax highlighting for zsh
-brew "zsh-syntax-highlighting"
 # Application launcher and productivity software
 cask "alfred"
 # Transfer files from and to an Android smartphone

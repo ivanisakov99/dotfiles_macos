@@ -25,7 +25,7 @@ eval export LS_COLORS=\${"$MY_LS_COLORS"}
 # Silently "git fetch" if there have been no fetches recently
 #
 # To enable this, set the "fetch.autofetch-interval" config option to
-# something recognised by `gdate -d`.
+# something recognised by `date -d`.
 #
 # For example:
 #     git config --global fetch.autofetch-interval '10 minutes ago'
@@ -39,7 +39,7 @@ function __git_maybe_fetch() {
           TEST_FILE="$(git rev-parse --git-dir)/FETCH_HEAD"
 
           MTIME="$(gstat -c %Y "$TEST_FILE" 2>/dev/null)"
-          TIME="$(gdate -d "$INTERVAL" +%s)"
+          TIME="$(date -d "$INTERVAL" +%s)"
 
           if [ "${MTIME:-0}" -lt "$TIME" ]; then
             touch "$TEST_FILE" 2>/dev/null &&
