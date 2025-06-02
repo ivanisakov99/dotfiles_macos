@@ -6,3 +6,6 @@ set -o pipefail # propagate non-zero status codes through pipes
 
 echo "Installing nix-darwin"
 sudo nix run nix-darwin --extra-experimental-features "nix-command flakes" -- switch --flake .#macbook
+
+echo "Installing home-manager"
+nix run home-manager -- switch --flake .#macbook -b backup

@@ -5,6 +5,10 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nix-darwin.url = "github:LnL7/nix-darwin";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
+    home-manager = {
+      url = "github:nix-community/home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -12,8 +16,17 @@
       self,
       nixpkgs,
       nix-darwin,
+      home-manager,
     }:
     {
+      homeConfigurations = {
+        # nix run home-manager -- switch --flake .#macbook
+        "macbook" = home-manager.lib.homeManagerConfiguration {
+          pkgs = nixpkgs.legacyPackages."x86_64-darwin";
+          modules = [ ./home.nix ];
+        };
+      };
+
       # Build darwin flake using:
       # $ darwin-rebuild switch --flake .#macbook
       darwinConfigurations = {
