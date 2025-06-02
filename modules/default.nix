@@ -3,5 +3,6 @@
   imports = [
     ./constants
     ./packages
+    ./files
   ];
 }

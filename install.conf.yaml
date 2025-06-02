@@ -10,10 +10,6 @@
 - clean: ["~", "~/.config", "~/.local/bin"]
 
 - link:
-    ~/.zshrc:
-    ~/.zshenv:
-    ~/.zprofile:
-
     ~/.gitconfig:
     ~/.gitignore_global:
 
