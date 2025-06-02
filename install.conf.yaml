@@ -28,8 +28,3 @@
       command: ./setup_macos_defaults.zsh
     - description: Setting up Github CLI
       command: ./setup_github.zsh
-
-- link:
-    ~/.local/bin/:
-      glob: true
-      path: bin/*
