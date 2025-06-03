@@ -32,6 +32,7 @@ alias ll='ls -laGFh'
 alias bbd="brew bundle dump --force --describe --global --no-vscode"
 alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
+alias vim='nvim'
 
 # Customise Prompt(s)
 ## Override ZSH_THEME to other themes (e.g. vcs_info, default, etc.)
