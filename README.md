@@ -25,7 +25,19 @@ git clone git@github.com:ivanisakov99/dotfiles_macos.git .
 
 ## Installation
 
-From the repo root folder run this to setup dotfiles:
+### Install Nix
+
+Set up Nix by running the following:
+
+```sh
+sh <(curl -L https://nixos.org/nix/install)
+```
+
+> NOTE: Reboot the system for the changes to take effect.
+
+### Install Script
+
+From the repo root folder run this to set up dotfiles:
 
 ```sh
 ./install.sh
