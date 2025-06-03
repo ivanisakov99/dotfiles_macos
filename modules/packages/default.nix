@@ -30,5 +30,9 @@
 
     # Tmux
     tmux
+
+    # Languages
+    cargo
+    rustc
   ];
 }
