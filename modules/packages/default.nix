@@ -34,5 +34,6 @@
     # Languages
     cargo
     rustc
+    nodejs
   ];
 }
