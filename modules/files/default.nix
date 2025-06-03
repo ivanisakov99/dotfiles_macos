@@ -8,6 +8,7 @@ in
     ".zshenv".source = mkDotfilesSymlink "zshenv";
     ".zprofile".source = mkDotfilesSymlink "zprofile";
     ".zshrc".source = mkDotfilesSymlink "zshrc";
+    ".zlogin".source = mkDotfilesSymlink "zlogin";
 
     ".gitconfig".source = mkDotfilesSymlink "gitconfig";
     ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
