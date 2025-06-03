@@ -7,10 +7,6 @@
       stdout: true
       stderr: true
 
-- clean: ["~", "~/.config", "~/.local/bin"]
-
-- link:
-
 - create:
     - ~/Developer
 
