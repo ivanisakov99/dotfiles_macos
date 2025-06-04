@@ -24,6 +24,8 @@
     lg = log --color --graph \
         --pretty=format:'%C(red)%h%C(reset) -%C(yellow)%d%C(reset) %s %C(green)(%cr) %C(bold blue)<%an>%C(reset)' \
         --abbrev-commit --date=relative
+    llog = log --oneline @{upstream}..HEAD
+    llp = log -p @{upstream}..HEAD
 [filter "lfs"]
     process = git-lfs filter-process
     required = true
