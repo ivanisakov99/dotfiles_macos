@@ -45,7 +45,7 @@ fi
 
 # Add Locations to $path Array
 typeset -U path
-path=(
+export path=(
   "$HOME/.local/bin"
   "$HOME/.nix-profile/bin"
   $path
@@ -53,7 +53,7 @@ path=(
 )
 
 typeset -U fpath
-fpath=(
+export fpath=(
   "$HOMEBREW_PREFIX/share/zsh/site-functions"
   "$HOMEBREW_PREFIX/share/zsh-completions"
   $fpath
