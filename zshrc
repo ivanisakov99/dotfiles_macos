@@ -21,6 +21,9 @@ setopt EXTENDED_HISTORY        # Store time in history
 setopt HIST_EXPIRE_DUPS_FIRST  # Unique events are more useful to me
 setopt HIST_VERIFY             # Make those history commands nice
 setopt INC_APPEND_HISTORY      # Immediately insert history into history file
+
+unsetopt SHARE_HISTORY         # Do not share history between active shells
+
 HISTSIZE=16000                 # Spots for duplicates/uniques
 SAVEHIST=15000                 # Unique events guaranteed
 HISTFILE="$HOME/.history"
