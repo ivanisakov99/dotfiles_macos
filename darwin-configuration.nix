@@ -26,6 +26,10 @@
   nixpkgs.hostPlatform = "aarch64-darwin";
 
   system.defaults = {
+    controlcenter = {
+      BatteryShowPercentage = true;
+    };
+
     finder = {
       # Finder: Show path bar
       ShowPathbar = true;
