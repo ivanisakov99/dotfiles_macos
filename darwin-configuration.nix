@@ -30,6 +30,11 @@
       BatteryShowPercentage = true;
     };
 
+    dock = {
+      # Mission Control: Group windows by application
+      expose-group-apps = true;
+    };
+
     finder = {
       # Finder: Show path bar
       ShowPathbar = true;
