@@ -33,6 +33,27 @@
     dock = {
       # Mission Control: Group windows by application
       expose-group-apps = true;
+
+      persistent-apps = [
+        "/System/Applications/Launchpad.app"
+        "/Applications/Safari.app"
+        "/System/Applications/Mail.app"
+        "/System/Applications/Messages.app"
+        "/System/Applications/FaceTime.app"
+        "/Applications/WhatsApp.app"
+        "/System/Applications/Calendar.app"
+        "/System/Applications/Notes.app"
+        "/System/Applications/Reminders.app"
+        "/Applications/Pages.app"
+        "/Applications/Numbers.app"
+        "/Applications/Keynote.app"
+        "/System/Applications/Utilities/Terminal.app"
+        "/Applications/iTerm.app"
+        "/Applications/Ghostty.app"
+        "/System/Applications/System Settings.app"
+        "/System/Applications/Utilities/Activity Monitor.app"
+        "/System/Applications/iPhone Mirroring.app"
+      ];
     };
 
     finder = {
