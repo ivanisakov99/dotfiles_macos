@@ -37,3 +37,6 @@ vim.opt.colorcolumn = "120"
 --    and `:help 'listchars'`
 vim.opt.list = true
 vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
+
+vim.opt.spell = true
+vim.opt.spelllang = "en_gb"
