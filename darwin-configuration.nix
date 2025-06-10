@@ -34,6 +34,13 @@
       # Mission Control: Group windows by application
       expose-group-apps = true;
 
+      # Magnification of Dock icons
+      largesize = 64;
+      launchanim = true;
+      magnification = true;
+      mineffect = "genie";
+      minimize-to-application = true;
+
       persistent-apps = [
         "/System/Applications/Launchpad.app"
         "/Applications/Safari.app"
@@ -54,6 +61,9 @@
         "/System/Applications/Utilities/Activity Monitor.app"
         "/System/Applications/iPhone Mirroring.app"
       ];
+
+      # Dock size
+      tilesize = 32;
     };
 
     finder = {
