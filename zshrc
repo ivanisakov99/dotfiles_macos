@@ -99,3 +99,6 @@ alias 'zmv=noglob zmv -W -M'
 
 source "$HOME/.nix-profile/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 source "$HOME"/.iterm2_shell_integration.zsh
+
+# Set up fzf key bindings and fuzzy completion
+source <(fzf --zsh)
