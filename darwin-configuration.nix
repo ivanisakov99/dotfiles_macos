@@ -26,6 +26,17 @@
   nixpkgs.hostPlatform = "aarch64-darwin";
 
   system.defaults = {
+    CustomSystemPreferences = {
+    };
+
+    CustomUserPreferences = {
+      # NOTE: Replacement for "system.defaults.trackpad.TrackpadRightClick"
+      "com.apple.AppleMultitouchTrackpad" = {
+        TrackpadCornerSecondaryClick = 2;
+        TrackpadRightClick = 0;
+      };
+    };
+
     controlcenter = {
       BatteryShowPercentage = true;
     };
@@ -77,6 +88,10 @@
       # “icnv” = Icon view, “Nlsv” = List view, “clmv” = Column View, “Flwv” = Gallery View.
       # The default is icnv.
       FXPreferredViewStyle = "Nlsv";
+    };
+
+    trackpad = {
+      Clicking = true;
     };
   };
 }
