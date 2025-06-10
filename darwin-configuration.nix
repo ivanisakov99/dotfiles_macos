@@ -3,6 +3,22 @@
   pkgs,
   ...
 }:
+let
+  hotCorners = {
+    Disabled = 1;
+    Mission_Control = 2;
+    Application_Windows = 3;
+    Desktop = 4;
+    Start_Screen_Saver = 5;
+    Disable_Screen_Saver = 6;
+    Dashboard = 7;
+    Put_Display_to_Sleep = 10;
+    Launchpad = 11;
+    Notification_Center = 12;
+    Lock_Screen = 13;
+    Quick_Note = 14;
+  };
+in
 {
   # List packages installed in system profile. To search by name, run:
   # $ nix-env -qaP | grep wget
@@ -79,6 +95,12 @@
 
       # Dock size
       tilesize = 32;
+
+      # Hot Corners
+      wvous-bl-corner = hotCorners.Start_Screen_Saver;
+      wvous-br-corner = hotCorners.Desktop;
+      wvous-tl-corner = hotCorners.Disabled;
+      wvous-tr-corner = hotCorners.Notification_Center;
     };
 
     finder = {
