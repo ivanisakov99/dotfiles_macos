@@ -37,6 +37,10 @@
       };
     };
 
+    NSGlobalDomain = {
+      AppleICUForce24HourTime = true;
+    };
+
     controlcenter = {
       BatteryShowPercentage = true;
     };
@@ -88,6 +92,18 @@
       # “icnv” = Icon view, “Nlsv” = List view, “clmv” = Column View, “Flwv” = Gallery View.
       # The default is icnv.
       FXPreferredViewStyle = "Nlsv";
+    };
+
+    menuExtraClock = {
+      Show24Hour = true;
+      ShowAMPM = false;
+
+      # Options:
+      # 0: When space allows
+      # 1: Always
+      # 2: Never
+      ShowDate = 0;
+      ShowDayOfWeek = true;
     };
 
     trackpad = {
