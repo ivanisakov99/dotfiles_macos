@@ -14,6 +14,21 @@ Follow [GitHub's docs to generate a new SSH key](https://docs.github.com/en/auth
 xcode-select --install
 ```
 
+### (For ARM Macs) Install Rosetta 2
+
+```sh
+softwareupdate --install-rosetta
+```
+
+> [!NOTE]
+> This will require a reboot.
+
+After the reboot, check if Rosetta is running:
+
+```sh
+pgrep -q oahd && echo 'Rosetta running' || echo 'Rosetta not running'
+```
+
 ### Cloning the Repo
 
 You can clone the repository wherever you want. (I keep it in `~/.dotfiles`)
