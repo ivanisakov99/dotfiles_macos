@@ -1,20 +1,23 @@
-# dotfiles_macos
-
-Dotfiles for macOS
+# Dotfiles for macOS
 
 ## Prerequisites
 
 ### Configure SSH keys
 
-Follow [GitHub's docs to generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+Follow
+[GitHub's docs to generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 ### Xcode Command Line Tools
+
+Run:
 
 ```sh
 xcode-select --install
 ```
 
 ### (For ARM Macs) Install Rosetta 2
+
+Run:
 
 ```sh
 softwareupdate --install-rosetta
@@ -29,47 +32,89 @@ After the reboot, check if Rosetta is running:
 pgrep -q oahd && echo 'Rosetta running' || echo 'Rosetta not running'
 ```
 
+## Installation
+
 ### Cloning the Repo
 
-You can clone the repository wherever you want. (I keep it in `~/.dotfiles`)
+Run:
 
 ```sh
-mkdir $HOME/.dotfiles && cd $HOME/.dotfiles
+DOTFILES_DIR="$HOME/.dotfiles" && \
+mkdir -pv "$DOTFILES_DIR" && cd "$DOTFILES_DIR" && \
 git clone git@github.com:ivanisakov99/dotfiles_macos.git .
 ```
 
-## Installation
-
 ### Install Nix
 
-Set up Nix by running the following:
+Run:
 
 ```sh
 sh <(curl -L https://nixos.org/nix/install)
 ```
 
-> NOTE: Reboot the system for the changes to take effect.
+> [!NOTE]
+> May need to reboot the system for the changes to take effect.
 
-### Install Script
+### Running the Installation Script
 
-From the repo root folder run this to set up dotfiles:
+* Run:
+
+    ```sh
+    ./install.sh
+    ```
+
+    > [!NOTE]
+    > One may face issues with creating the nix partition. The command below should solve it:
+    >
+    > ```sh
+    > sudo mkdir -m 0755 /nix && sudo chown ivan /nix
+    > ```
+
+## Upgrading
+
+* `nix-darwin`
+
+    ```sh
+    sudo darwin-rebuild switch --flake .#macbook
+    ```
+
+    * Cleaning up old generations:
+
+        ```sh
+        sudo nix-collect-garbage -d
+        ```
+
+* `home-manager`
 
 ```sh
-./install.sh
+nix run home-manager -- switch --flake .#macbook -b backup
+```
+
+* `Homebrew`
+
+```sh
+brew upgrade
+```
+
+## Updating
+
+* `Nix`
+
+```sh
+nix flake update
+```
+
+* `Homebrew`
+
+```sh
+brew update
 ```
 
 ## References
 
-* [MacOS dotfiles course](http://dotfiles.eieio.xyz).
-
-## TODOs
-
-* Terminal Preferences
-* Change shell to ZSH
-* Dock Preferences
-* Mission Control preferences
-* Finder show Path Bar
-* Trackpad settings
-* Git (config, and SSH)
-* Alfred (turn off Spotlight shortcut and use for Alfred)
-* Snappy (turn off cmd+shift+4 for screenshots and use for Snappy)
+* [macOS dotfiles course](http://dotfiles.eieio.xyz).
+* [Dotbot](https://github.com/anishathalye/dotbot).
+* [Homebrew](https://docs.brew.sh/).
+* [Nix](https://nixos.org/):
+    * [Nix-Darwin manual](https://nix-darwin.github.io/nix-darwin/manual/)
+    * [Home-manager manual](https://nix-community.github.io/home-manager/)
