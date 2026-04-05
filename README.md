@@ -63,12 +63,12 @@ sh <(curl -L https://nixos.org/nix/install)
     ./install.sh
     ```
 
-    > [!NOTE]
-    > One may face issues with creating the nix partition. The command below should solve it:
-    >
-    > ```sh
-    > sudo mkdir -m 0755 /nix && sudo chown ivan /nix
-    > ```
+> [!NOTE]
+> One may face issues with creating the nix partition. The command below should solve it:
+>
+> ```sh
+> sudo mkdir -m 0755 /nix && sudo chown ivan /nix
+> ```
 
 ## Upgrading
 
