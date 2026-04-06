@@ -1,5 +1,7 @@
 return {
   "nvim-treesitter/nvim-treesitter",
+  -- TODO: Migrate to `main` branch at some point, as it's not backwards compatible
+  branch = "master",
   build = ":TSUpdate",
   event = { "BufReadPre", "BufNewFile" },
   opts = {
