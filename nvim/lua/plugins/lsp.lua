@@ -18,6 +18,10 @@ return {
     servers = {},
   },
   config = function(_, opts)
+    vim.diagnostic.config({
+      virtual_text = true,
+    })
+
     for server, lsp_config in pairs(opts.servers) do
       vim.lsp.config(server, lsp_config)
     end
