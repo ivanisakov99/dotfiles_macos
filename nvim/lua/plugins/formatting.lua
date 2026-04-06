@@ -1,21 +1,16 @@
 return {
   "stevearc/conform.nvim",
   event = { "BufReadPre", "BufNewFile" },
-  config = function()
-    require("conform").setup({
-      formatters_by_ft = {
-        lua = { "stylua" },
-        nix = { "nixfmt" },
-      },
-      format_on_save = {
-        lsp_fallback = true,
-        async = false,
-      },
-    })
+  opts = {
+    formatters_by_ft = {},
+    formatters = {},
+  },
+  config = function(_, opts)
+    require("conform").setup(opts)
 
     vim.keymap.set({ "n", "v" }, "<leader>mp", function()
       require("conform").format({
-        lsp_fallback = true,
+        lsp_format = "fallback",
         async = false,
       })
     end, { desc = "Format file or range (in visual mode)" })
