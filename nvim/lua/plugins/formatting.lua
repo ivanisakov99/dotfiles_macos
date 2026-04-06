@@ -8,7 +8,7 @@ return {
   config = function(_, opts)
     require("conform").setup(opts)
 
-    vim.keymap.set({ "n", "v" }, "<leader>mp", function()
+    vim.keymap.set({ "n", "v" }, "<leader>f", function()
       require("conform").format({
         lsp_format = "fallback",
         async = false,
