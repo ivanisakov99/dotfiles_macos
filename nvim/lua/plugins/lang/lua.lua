@@ -121,6 +121,14 @@ return {
           "selene",
         },
       },
+      linters = {
+        luacheck = {
+          prepend_args = { "--default-config", os.getenv("DOTFILES_DIR") .. "/nvim/.luacheckrc" },
+        },
+        selene = {
+          prepend_args = { "--config", os.getenv("DOTFILES_DIR") .. "/nvim/selene.toml" },
+        },
+      },
     },
   },
 }
