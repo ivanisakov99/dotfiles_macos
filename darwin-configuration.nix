@@ -1,6 +1,7 @@
 {
   self,
   pkgs,
+  config,
   ...
 }:
 let
@@ -20,6 +21,10 @@ let
   };
 in
 {
+  imports = [
+    ./modules/constants
+  ];
+
   # List packages installed in system profile. To search by name, run:
   # $ nix-env -qaP | grep wget
   environment.systemPackages = with pkgs; [
@@ -30,6 +35,8 @@ in
 
   # Enable alternative shell support in nix-darwin.
   # programs.fish.enable = true;
+
+  system.primaryUser = "${config.username}";
 
   # Set Git commit hash for darwin-version.
   system.configurationRevision = self.rev or self.dirtyRev or null;

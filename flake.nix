@@ -20,15 +20,18 @@
     }:
     {
       homeConfigurations = {
-        # nix run home-manager -- switch --flake .#macbook
+        # Build home flake using:
+        # $ nix run home-manager -- switch --flake .#macbook
         "macbook" = home-manager.lib.homeManagerConfiguration {
           pkgs = nixpkgs.legacyPackages."aarch64-darwin";
-          modules = [ ./home.nix ];
+          modules = [
+            ./home.nix
+          ];
         };
       };
 
       # Build darwin flake using:
-      # $ darwin-rebuild switch --flake .#macbook
+      # $ sudo darwin-rebuild switch --flake .#macbook
       darwinConfigurations = {
         "macbook" = nix-darwin.lib.darwinSystem {
           modules = [
