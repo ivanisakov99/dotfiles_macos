@@ -80,7 +80,7 @@ in
       minimize-to-application = true;
 
       persistent-apps = [
-        "/System/Applications/Launchpad.app"
+        "/System/Applications/Apps.app"
         "/Applications/Safari.app"
         "/System/Applications/Mail.app"
         "/System/Applications/Messages.app"
