@@ -12,11 +12,11 @@ return {
     dependencies = {
       {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = function(_, opts)
-          vim.list_extend(opts.ensure_installed, {
+        opts = {
+          ensure_installed = {
             "nil_ls",
-          })
-        end,
+          },
+        },
       },
     },
     opts = {

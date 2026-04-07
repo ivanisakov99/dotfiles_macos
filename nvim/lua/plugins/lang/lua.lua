@@ -12,11 +12,11 @@ return {
     dependencies = {
       {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = function(_, opts)
-          vim.list_extend(opts.ensure_installed, {
+        opts = {
+          ensure_installed = {
             "lua_ls",
-          })
-        end,
+          },
+        },
       },
     },
     opts = {
@@ -88,11 +88,11 @@ return {
     dependencies = {
       {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = function(_, opts)
-          vim.list_extend(opts.ensure_installed, {
+        opts = {
+          ensure_installed = {
             "stylua",
-          })
-        end,
+          },
+        },
       },
     },
     opts = {
@@ -106,12 +106,12 @@ return {
     dependencies = {
       {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = function(_, opts)
-          vim.list_extend(opts.ensure_installed, {
+        opts = {
+          ensure_installed = {
             "luacheck",
             "selene",
-          })
-        end,
+          },
+        },
       },
     },
     opts = {
