@@ -4,6 +4,7 @@ return {
   branch = "master",
   build = ":TSUpdate",
   event = { "BufReadPre", "BufNewFile" },
+  opts_extend = { "ensure_installed" },
   opts = {
     -- A list of parser names
     ensure_installed = {},
