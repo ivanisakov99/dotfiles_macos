@@ -28,6 +28,8 @@ cask "jetbrains-toolbox"
 cask "logi-options+"
 # Tool to control external monitor brightness & volume
 cask "monitorcontrol"
+# Control your tools with a few keystrokes
+cask "raycast"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
 # Application to control your PlayStation 4 or PlayStation 5
