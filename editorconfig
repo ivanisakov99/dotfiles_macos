@@ -22,7 +22,7 @@ charset = utf-8
 [*.{apinotes,yaml,yml}]
 indent_size = 2
 
-[{*.bash,*.sh,*.zsh,*zshrc,*zshenv,*zprofile}]
+[*.{lua,nix}]
 indent_size = 2
 tab_width = 2
 
