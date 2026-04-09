@@ -27,7 +27,7 @@ return {
           done_style = "Constant", -- Highlight group for completed LSP tasks
           progress_ttl = math.huge, -- How long a message should persist when in progress
           -- Icon shown when LSP progress tasks are in progress
-          progress_icon = { pattern = "dots", period = 1 },
+          progress_icon = { "dots" },
           -- Highlight group for in-progress LSP tasks
           progress_style = "WarningMsg",
           group_style = "Title", -- Highlight group for group name (LSP server name)
@@ -74,10 +74,13 @@ return {
         -- Options related to how notifications are rendered as text
         view = {
           stack_upwards = true, -- Display notification items from bottom to top
+          align = "message", -- Indent messages longer than a single line
+          reflow = false, -- Reflow (wrap) messages wider than notification window
           icon_separator = " ", -- Separator between group name and icon
           group_separator = "---", -- Separator between notification groups
           -- Highlight group used for group separator
           group_separator_hl = "Comment",
+          line_margin = 1, -- Spaces to pad both sides of each non-empty line
           -- How to render notification messages
           render_message = function(msg, cnt)
             return cnt == 1 and msg or string.format("(%dx) %s", cnt, msg)
@@ -96,6 +99,9 @@ return {
           y_padding = 0, -- Padding from bottom edge of window boundary
           align = "bottom", -- How to align the notification window
           relative = "editor", -- What the notification window position is relative to
+          tabstop = 8, -- Width of each tab character in the notification window
+          avoid = {}, -- Filetypes the notification window should avoid
+          -- e.g., { "aerial", "NvimTree", "neotest-summary" }
         },
       },
 
@@ -103,9 +109,11 @@ return {
       integration = {
         ["nvim-tree"] = {
           enable = true, -- Integrate with nvim-tree/nvim-tree.lua (if installed)
+          -- DEPRECATED; use notification.window.avoid = { "NvimTree" }
         },
         ["xcodebuild-nvim"] = {
           enable = true, -- Integrate with wojciech-kulik/xcodebuild.nvim (if installed)
+          -- DEPRECATED; use notification.window.avoid = { "TestExplorer" }
         },
       },
 
