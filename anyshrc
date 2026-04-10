@@ -1,4 +1,6 @@
 # -*- shell-script -*-
+# vim: filetype=sh
+
 # Shell-neutral configuration - should be called from shell-specific
 # *shrc files
 

@@ -5,7 +5,7 @@ export MANPAGER="sh -c 'sed -u -e \"s/\\x1B\[[0-9;]*m//g; s/.\\x08//g\" | bat -l
 export HOMEBREW_CASK_OPTS="--no-quarantine"
 export NULLCMD=bat
 
-source "$DOTFILES_DIR"/anyshrc.sh
+source "$DOTFILES_DIR"/anyshrc
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" ] && \. "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" # This loads nvm
