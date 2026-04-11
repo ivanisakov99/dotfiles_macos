@@ -17,9 +17,6 @@
     nano
     less
 
-    # Tmux
-    tmux
-
     # Languages
     cargo
     rustc

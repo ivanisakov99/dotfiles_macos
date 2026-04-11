@@ -9,5 +9,6 @@
     ./less
     ./nvim
     ./packages
+    ./tmux
   ];
 }

@@ -12,8 +12,6 @@ in
 
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
 
-    ".tmux.conf".source = mkDotfilesSymlink "tmux/tmux.conf";
-
     ".Brewfile".source = mkDotfilesSymlink "Brewfile";
 
     ".config/ghostty".source = mkDotfilesSymlink "ghostty";
@@ -22,7 +20,5 @@ in
       url = "https://iterm2.com/shell_integration/zsh";
       sha256 = "kQJ8bVIh7nEjYJ6OWqiEDqIY+YWD5RbD1CXV+KKyDno=";
     };
-
-    ".local/bin/tmux-sessionizer".source = mkDotfilesSymlink "bin/tmux-sessionizer";
   };
 }
