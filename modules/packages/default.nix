@@ -17,15 +17,6 @@
     nano
     less
 
-    # Neovim
-    neovim
-    luarocks-nix
-    luajit
-    stylua
-    tree-sitter
-    fzf
-    ripgrep
-
     # Tmux
     tmux
 

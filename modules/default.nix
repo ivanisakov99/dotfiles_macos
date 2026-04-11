@@ -7,6 +7,7 @@
     ./gh
     ./git
     ./less
+    ./nvim
     ./packages
   ];
 }
