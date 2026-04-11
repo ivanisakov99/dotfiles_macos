@@ -7,8 +7,6 @@
     # General
     coreutils
     findutils
-    git
-    git-lfs
     jq
     expect
     openssl

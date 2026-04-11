@@ -5,6 +5,7 @@
     ./constants
     ./files
     ./gh
+    ./git
     ./packages
   ];
 }

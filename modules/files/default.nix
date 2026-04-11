@@ -10,9 +10,6 @@ in
     ".zshrc".source = mkDotfilesSymlink "zshrc";
     ".zlogin".source = mkDotfilesSymlink "zlogin";
 
-    ".gitconfig".source = mkDotfilesSymlink "gitconfig";
-    ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
-
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
 
     ".tmux.conf".source = mkDotfilesSymlink "tmux/tmux.conf";
