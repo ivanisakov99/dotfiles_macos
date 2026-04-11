@@ -1,11 +1,10 @@
 { ... }:
 {
   imports = [
-    ./constants
-    ./packages
-    ./files
-
     ./bat
+    ./constants
+    ./files
     ./gh
+    ./packages
   ];
 }
