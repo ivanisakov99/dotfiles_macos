@@ -6,6 +6,7 @@
     ./files
     ./gh
     ./git
+    ./less
     ./packages
   ];
 }
