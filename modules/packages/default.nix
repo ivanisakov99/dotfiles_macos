@@ -1,9 +1,6 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    # Formatting
-    nixfmt-rfc-style
-
     # General
     coreutils
     findutils

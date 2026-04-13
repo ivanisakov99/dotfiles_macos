@@ -6,6 +6,7 @@
     ./files
     ./gh
     ./git
+    ./lang
     ./less
     ./nvim
     ./packages
