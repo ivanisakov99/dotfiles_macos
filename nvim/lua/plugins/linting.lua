@@ -1,3 +1,9 @@
+local function list_prepend(dst, src)
+  for i = 1, #src do
+    table.insert(dst, i, src[i])
+  end
+end
+
 return {
   "mfussenegger/nvim-lint",
   event = { "BufReadPre", "BufNewFile" },
@@ -15,7 +21,7 @@ return {
         lint.linters[name] = vim.tbl_deep_extend("force", lint.linters[name], linter)
         if type(linter.prepend_args) == "table" then
           lint.linters[name].args = lint.linters[name].args or {}
-          vim.list_extend(lint.linters[name].args, linter.prepend_args)
+          list_prepend(lint.linters[name].args, linter.prepend_args)
         end
       else
         lint.linters[name] = linter
