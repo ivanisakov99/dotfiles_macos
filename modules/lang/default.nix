@@ -4,5 +4,6 @@
     ./go
     ./markdown
     ./nix
+    ./toml
   ];
 }
