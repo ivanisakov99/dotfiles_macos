@@ -6,18 +6,31 @@
 }:
 let
   hotCorners = {
-    Disabled = 1;
-    Mission_Control = 2;
-    Application_Windows = 3;
-    Desktop = 4;
-    Start_Screen_Saver = 5;
-    Disable_Screen_Saver = 6;
-    Dashboard = 7;
-    Put_Display_to_Sleep = 10;
-    Launchpad = 11;
-    Notification_Center = 12;
-    Lock_Screen = 13;
-    Quick_Note = 14;
+    # Hot Corners:
+    # * 1: Disabled
+    disabled = 1;
+    # * 2: Mission Control
+    missionControl = 2;
+    # * 3: Application Windows
+    applicationWindows = 3;
+    # * 4: Desktop
+    desktop = 4;
+    # * 5: Start Screen Saver
+    startScreenSaver = 5;
+    # * 6: Disable Screen Saver
+    disableScreenSaver = 6;
+    # * 7: Dashboard
+    dashboard = 7;
+    # * 10: Put Display to Sleep
+    putDisplayToSleep = 10;
+    # * 11: Launchpad
+    launchpad = 11;
+    # * 12: Notification Centre
+    notificationCentre = 12;
+    # * 13: Lock Screen
+    lockScreen = 13;
+    # * 14: Quick Note
+    quickNote = 14;
   };
 in
 {
@@ -104,10 +117,10 @@ in
       tilesize = 32;
 
       # Hot Corners
-      wvous-bl-corner = hotCorners.Start_Screen_Saver;
-      wvous-br-corner = hotCorners.Desktop;
-      wvous-tl-corner = hotCorners.Disabled;
-      wvous-tr-corner = hotCorners.Notification_Center;
+      wvous-bl-corner = hotCorners.startScreenSaver;
+      wvous-br-corner = hotCorners.desktop;
+      wvous-tl-corner = hotCorners.disabled;
+      wvous-tr-corner = hotCorners.notificationCentre;
     };
 
     finder = {
