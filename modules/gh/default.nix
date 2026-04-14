@@ -11,20 +11,21 @@ let
         "/usr/bin"
       ];
     };
-    text = ''
-      if ! ${pkgs.gh}/bin/gh auth status &>/dev/null; then
-          echo "Setting up GitHub CLI..."
-          ${pkgs.gh}/bin/gh auth login \
-              --git-protocol "ssh" \
-              --hostname github.com \
-              --web \
-              --skip-ssh-key
-          
-          ${pkgs.gh}/bin/gh config set git_protocol ssh
-      else
-          echo "GitHub CLI is setup"
-      fi
-    '';
+    text = # Bash
+      ''
+        if ! ${pkgs.gh}/bin/gh auth status &>/dev/null; then
+            echo "Setting up GitHub CLI..."
+            ${pkgs.gh}/bin/gh auth login \
+                --git-protocol "ssh" \
+                --hostname github.com \
+                --web \
+                --skip-ssh-key
+
+            ${pkgs.gh}/bin/gh config set git_protocol ssh
+        else
+            echo "GitHub CLI is setup"
+        fi
+      '';
   };
 in
 {
@@ -34,9 +35,11 @@ in
     ];
 
     activation = {
-      ghAuth = hm.dag.entryAfter [ "installPackages" ] ''
-        ${authScript}/bin/gh-auth
-      '';
+      ghAuth =
+        hm.dag.entryAfter [ "installPackages" ] # Bash
+          ''
+            ${authScript}/bin/gh-auth
+          '';
     };
   };
 }
