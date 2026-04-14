@@ -14,14 +14,15 @@ let
 
   CA_BUNDLE =
     if pkgs.stdenv.isDarwin then
-      pkgs.runCommandLocal "export-macos-certs-2022-10-14" { } ''
-        # https://stackoverflow.com/questions/40684543/how-to-make-python-use-ca-certificates-from-mac-os-truststore/72053605#72053605
-        (
-          # Or security find-certificate -a -p ls ...
-          /usr/bin/security export -t certs -f pemseq -k /System/Library/Keychains/SystemRootCertificates.keychain
-          /usr/bin/security export -t certs -f pemseq -k /Library/Keychains/System.keychain
-        ) > $out
-      ''
+      pkgs.runCommandLocal "export-macos-certs-2022-10-14" { } # Bash
+        ''
+          # https://stackoverflow.com/questions/40684543/how-to-make-python-use-ca-certificates-from-mac-os-truststore/72053605#72053605
+          (
+            # Or security find-certificate -a -p ls ...
+            /usr/bin/security export -t certs -f pemseq -k /System/Library/Keychains/SystemRootCertificates.keychain
+            /usr/bin/security export -t certs -f pemseq -k /Library/Keychains/System.keychain
+          ) > $out
+        ''
     else
       "/etc/pki/tls/cert.pem";
 in
