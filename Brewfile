@@ -2,8 +2,6 @@
 brew "mas"
 # Manage multiple Node.js versions
 brew "nvm"
-# AI coding agent, built for the terminal
-brew "opencode"
 # Plugin manager for tmux
 brew "tpm"
 # Application launcher and productivity software

@@ -10,6 +10,7 @@
     ./lang
     ./less
     ./nvim
+    ./opencode
     ./packages
     ./programs
     ./tmux
