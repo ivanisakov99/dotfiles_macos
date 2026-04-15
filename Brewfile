@@ -42,12 +42,12 @@ cask "steam"
 cask "visual-studio-code"
 # Video communication and virtual meeting platform
 cask "zoom"
-mas "Keynote", id: 409183694
+mas "Keynote", id: 361285480
 mas "Microsoft Excel", id: 462058435
 mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Prime Video", id: 545519333
 mas "The Unarchiver", id: 425424353
 mas "WhatsApp", id: 310633997
