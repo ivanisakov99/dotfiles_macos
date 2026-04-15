@@ -11,7 +11,12 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        bashls = {},
+        bashls = {
+          ---@type lspconfig.settings.bashls
+          settings = {
+            bashIde = {},
+          },
+        },
       },
     },
   },
