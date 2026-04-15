@@ -9,16 +9,6 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "nil_ls",
-          },
-        },
-      },
-    },
     opts = {
       servers = {
         nil_ls = {},
