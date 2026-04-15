@@ -14,6 +14,8 @@ cask "android-file-transfer"
 cask "chatgpt"
 # OpenJDK distribution from Amazon
 cask "corretto"
+# Voice and text chat software
+cask "discord"
 # Web browser
 cask "firefox"
 # Terminal emulator that uses platform-native UI and GPU acceleration
