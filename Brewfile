@@ -34,6 +34,8 @@ cask "monitorcontrol"
 cask "raycast"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# System monitor for the menu bar
+cask "stats"
 # Open-source code editor
 cask "visual-studio-code"
 # Video communication and virtual meeting platform
