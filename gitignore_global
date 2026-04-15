@@ -10,5 +10,9 @@ rubocop.yml
 node_modules/
 package-lock.json
 
+# Python
+.env
+pyrightconfig.json
+
 # vim-obsession
 Session.vim
