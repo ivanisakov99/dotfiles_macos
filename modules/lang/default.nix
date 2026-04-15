@@ -8,5 +8,6 @@
     ./ruby
     ./shell
     ./toml
+    ./yaml
   ];
 }
