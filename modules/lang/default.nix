@@ -1,6 +1,7 @@
 { ... }:
 {
   imports = [
+    ./cmake
     ./go
     ./markdown
     ./nix
