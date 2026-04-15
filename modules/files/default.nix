@@ -12,8 +12,6 @@ in
 
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
 
-    ".Brewfile".source = mkDotfilesSymlink "Brewfile";
-
     ".config/ghostty".source = mkDotfilesSymlink "ghostty";
 
     ".iterm2_shell_integration.zsh".source = pkgs.fetchurl {
