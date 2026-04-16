@@ -12,7 +12,6 @@
     zsh-completions
     zsh-syntax-highlighting
     nano
-    less
 
     # Languages
     cargo
