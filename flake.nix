@@ -21,7 +21,7 @@
     {
       homeConfigurations = {
         # Build home flake using:
-        # $ nix run home-manager -- switch --flake .#macbook
+        # $ home-manager switch --flake .#macbook
         "macbook" = home-manager.lib.homeManagerConfiguration {
           pkgs = nixpkgs.legacyPackages."aarch64-darwin";
           modules = [
