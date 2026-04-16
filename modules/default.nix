@@ -10,6 +10,7 @@
     ./lang
     ./less
     ./nvim
+    ./obsidian
     ./opencode
     ./packages
     ./programs
