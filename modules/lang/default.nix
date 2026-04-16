@@ -3,6 +3,7 @@
   imports = [
     ./cmake
     ./go
+    ./lua
     ./markdown
     ./nix
     ./python

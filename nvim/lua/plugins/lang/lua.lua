@@ -9,16 +9,6 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "lua_ls",
-          },
-        },
-      },
-    },
     opts = {
       servers = {
         lua_ls = {
@@ -85,16 +75,6 @@ return {
   },
   {
     "stevearc/conform.nvim",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "stylua",
-          },
-        },
-      },
-    },
     opts = {
       formatters_by_ft = {
         lua = { "stylua" },
@@ -103,17 +83,6 @@ return {
   },
   {
     "mfussenegger/nvim-lint",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "luacheck",
-            "selene",
-          },
-        },
-      },
-    },
     opts = {
       linters_by_ft = {
         lua = {
