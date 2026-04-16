@@ -1,4 +1,9 @@
-{ config, pkgs, ... }:
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}:
 {
   # Auto upgrade Nix to the unstable version
   # https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/package-management/nix/default.nix#L284
@@ -25,6 +30,12 @@
     NIX_SSL_CERT_FILE = config.ca_bundle;
     REQUESTS_CA_BUNDLE = config.ca_bundle;
   };
+
+  home.activation.customDirs =
+    lib.hm.dag.entryAfter [ "installPackages" ] # Bash
+      ''
+        mkdir -pv -m 700 ${config.home.homeDirectory}/Developer
+      '';
 
   imports = [
     ./modules

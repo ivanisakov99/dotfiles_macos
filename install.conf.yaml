@@ -7,9 +7,6 @@
       stdout: true
       stderr: true
 
-- create:
-    - ~/Developer
-
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
     - description: Setting up Nix Darwin and Home Manager
