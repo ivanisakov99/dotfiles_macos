@@ -11,16 +11,6 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "gopls",
-          },
-        },
-      },
-    },
     opts = {
       servers = {
         gopls = {},
@@ -29,16 +19,6 @@ return {
   },
   {
     "stevearc/conform.nvim",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "gofumpt",
-          },
-        },
-      },
-    },
     opts = {
       formatters_by_ft = {
         go = { "gofumpt" },
