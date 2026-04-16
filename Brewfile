@@ -4,8 +4,6 @@ brew "mas"
 brew "nvm"
 # Plugin manager for tmux
 brew "tpm"
-# Application launcher and productivity software
-cask "alfred"
 # Transfer files from and to an Android smartphone
 cask "android-file-transfer"
 # OpenAI's official ChatGPT desktop app
