@@ -113,7 +113,6 @@ brew update
 ## References
 
 * [macOS dotfiles course](http://dotfiles.eieio.xyz).
-* [Dotbot](https://github.com/anishathalye/dotbot).
 * [Homebrew](https://docs.brew.sh/).
 * [Nix](https://nixos.org/):
     * [Nix-Darwin manual](https://nix-darwin.github.io/nix-darwin/manual/)

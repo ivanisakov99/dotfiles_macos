@@ -1,16 +1,19 @@
 #!/usr/bin/env bash
 
 set -o errexit  # exit on non-zero status code
+set -o nounset  # exit on uninitialized variable
 set -o pipefail # propagate non-zero status codes through pipes
 
-CONFIG="install.conf.yaml"
-DOTBOT_DIR="dotbot"
+if [ ! -f "$HOME"/.config/nix/nix.conf ]; then
+  echo "Creating Nix configuration file"
+  mkdir -pv "$HOME"/.config/nix
+  echo "experimental-features = nix-command flakes" > "$HOME"/.config/nix/nix.conf
+else
+  echo "Nix configuration file already created"
+fi
 
-DOTBOT_BIN="bin/dotbot"
-BASEDIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+echo "Installing nix-darwin"
+sudo nix run nix-darwin --extra-experimental-features "nix-command flakes" -- switch --flake .#macbook
 
-cd "${BASEDIR}"
-git -C "${DOTBOT_DIR}" submodule sync --quiet --recursive
-git submodule update --init --recursive "${DOTBOT_DIR}"
-
-"${BASEDIR}/${DOTBOT_DIR}/${DOTBOT_BIN}" -d "${BASEDIR}" -c "${CONFIG}" "${@}"
+echo "Installing home-manager"
+nix run home-manager -- switch --flake .#macbook -b backup
