@@ -7,6 +7,7 @@ in
     packages = with pkgs; [
       ltex-ls-plus
       markdownlint-cli
+      python3Packages.pylatexenc
     ];
 
     file = {
