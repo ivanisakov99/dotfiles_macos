@@ -5,7 +5,7 @@ in
 {
   home = {
     packages = with pkgs; [
-      ltex-ls
+      ltex-ls-plus
       markdownlint-cli
     ];
 
