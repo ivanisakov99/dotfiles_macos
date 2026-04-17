@@ -12,7 +12,14 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        ltex_plus = {},
+        ltex_plus = {
+          ---@type lspconfig.settings.ltex
+          settings = {
+            ltex = {
+              language = "en-GB",
+            },
+          },
+        },
       },
     },
   },
