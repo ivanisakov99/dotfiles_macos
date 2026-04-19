@@ -1,6 +1,7 @@
 { ... }:
 {
   imports = [
+    ./c
     ./cmake
     ./go
     ./lua
