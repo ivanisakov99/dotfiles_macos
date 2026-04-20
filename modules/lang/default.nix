@@ -9,6 +9,7 @@
     ./nix
     ./python
     ./ruby
+    ./rust
     ./shell
     ./toml
     ./yaml

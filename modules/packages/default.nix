@@ -14,8 +14,6 @@
     nano
 
     # Languages
-    cargo
-    rustc
     nodejs
   ];
 }
