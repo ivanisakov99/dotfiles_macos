@@ -10,6 +10,12 @@ rubocop.yml
 node_modules/
 package-lock.json
 
+# Java
+.classpath
+.factorypath
+.project
+/.settings
+
 # Ruby
 .solargraph.yml
 

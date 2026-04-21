@@ -4,6 +4,7 @@
     ./c
     ./cmake
     ./go
+    ./java
     ./lua
     ./markdown
     ./nix
