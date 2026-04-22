@@ -14,6 +14,7 @@ in
     ];
 
     file = {
+      ".config/checkstyle".source = mkDotfilesSymlink "checkstyle";
       ".config/eclipse".source = mkDotfilesSymlink "eclipse";
     };
   };

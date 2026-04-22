@@ -1,0 +1,184 @@
+<?xml version="1.0"?>
+<!DOCTYPE module PUBLIC
+          "-//Puppy Crawl//DTD Check Configuration 1.3//EN"
+          "https://checkstyle.org/dtds/configuration_1_3.dtd">
+
+<module name="Checker">
+
+    <!-- Checks that tabs are not used for white-space -->
+    <module name="FileTabCharacter"/>
+
+    <!-- Require a newline at the EOF -->
+    <module name="NewlineAtEndOfFile">
+        <!-- Unix-style newlines-->
+        <property name="lineSeparator" value="lf"/>
+    </module>
+
+    <!-- Check for Windows newlines. -->
+    <module name="RegexpMultiline">
+        <property name="message" value="File contains carriage return (Windows newlines). Run `dos2unix` to convert this file to Unix line endings."/>
+        <property name="format" value="\r"/>
+    </module>
+
+    <!-- LINE LENGTH -->
+    <!-- See https://checkstyle.sourceforge.io/checks/sizes/index.html -->
+    <module name="LineLength">
+        <property name="max" value="120"/>
+        <!-- First regex part: ignore lines that begin with " * " or " //" , followed by just one word. For example, really long urls in comments -->
+        <!-- Second part: ignore string literals that are the only thing on the line
+               (They can be followed by an optional) and then an optional , or ; )-->
+        <!-- Third part: Ignore long package names, and imports -->
+        <property name="ignorePattern"
+                  value='(^\s*(\*)|(\/\/) *[^ ]+$)|(^\s*\"[^"]*"\)?[,;]?$)|(^(package|import) .*)'/>
+    </module>
+
+    <module name="TreeWalker">
+
+        <!-- BLOCKS -->
+        <!-- See https://checkstyle.sourceforge.io/checks/blocks/index.html -->
+        <module name="EmptyBlock"/>
+        <module name="LeftCurly"/>
+        <module name="RightCurly"/>
+        <module name="NeedBraces"/>
+
+        <!-- CODE ISSUES -->
+        <!-- See https://checkstyle.sourceforge.io/checks/coding/index.html -->
+        <module name="EmptyStatement"/>
+        <!-- "foo".equals(myNull) instead of myNull.equals("foo") -->
+        <module name="EqualsAvoidNull"/>
+        <!-- Verify classes with equals() also have hashcode() -->
+        <module name="EqualsHashCode"/>
+        <!-- Check for local variables which shadow a field defined in the same class. -->
+        <module name="HiddenField">
+            <property name="ignoreSetter" value="true"/>
+            <property name="ignoreConstructorParameter" value="true"/>
+            <property name="setterCanReturnItsClass" value="true"/>
+        </module>
+        <!-- Classes with all static helpers shouldn't have public constructor -->
+        <module name="HideUtilityClassConstructor"/>
+        <!-- Example: make sure we use Boolean.TRUE instead of new Boolean() -->
+        <module name="IllegalInstantiation"/>
+        <!-- Check for sub expressions such as Integer.toString(i = 3); -->
+        <module name="InnerAssignment"/>
+        <!-- Magic numbers are bad -->
+        <module name="MagicNumber" />
+        <module name="MissingSwitchDefault"/>
+        <module name="DefaultComesLast"/>
+        <!-- Don't override clone() -->
+        <module name="NoClone"/>
+        <!-- Don't override finalize() -->
+        <module name="NoFinalizer"/>
+        <!-- Boolean zen stuff -->
+        <module name="SimplifyBooleanExpression"/>
+        <module name="SimplifyBooleanReturn"/>
+        <!-- Remember to remove unnecessary variables -->
+        <module name="UnusedLocalVariable"/>
+
+        <!-- IMPORT RULES -->
+        <!-- See https://checkstyle.sourceforge.io/checks/imports/index.html -->
+        <!-- No .* imports -->
+        <module name="AvoidStarImport"/>
+        <!-- Do not use edu.emory packages -->
+        <module name="IllegalImport">
+            <property name="illegalPkgs" value="edu.emory"/>
+        </module>
+        <module name="RedundantImport"/>
+        <module name="UnusedImports"/>
+
+        <!-- MISC -->
+        <!-- See https://checkstyle.sourceforge.io/checks/misc/index.html -->
+        <!-- Method parameters should be final -->
+        <module name="FinalParameters"/>
+        <!-- Check for the usual indentation levels -->
+        <module name="Indentation">
+            <property name="caseIndent" value="4"/>
+            <property name="lineWrappingIndentation" value="8"/>
+        </module>
+        <!-- long constants should end with L, not l -->
+        <module name="UpperEll"/>
+        <!-- Use Java style arrays -->
+        <module name="ArrayTypeStyle">
+            <property name="javaStyle" value="true"/>
+        </module>
+
+        <!-- MODIFIERS -->
+        <!-- See https://checkstyle.sourceforge.io/checks/modifier/index.html -->
+        <module name="ModifierOrder"/>
+        <module name="RedundantModifier">
+            <property name="tokens" value="METHOD_DEF,VARIABLE_DEF,ANNOTATION_FIELD_DEF"/>
+        </module>
+
+        <!-- NAMING -->
+        <!-- See https://checkstyle.sourceforge.io/checks/naming/index.html -->
+        <!-- Check for naming conventions -->
+        <module name="ConstantName"/>
+        <module name="LocalFinalVariableName"/>
+        <module name="LocalVariableName"/>
+        <module name="MemberName">
+            <property name="format" value="^[a-z][A-Za-z0-9]*[_]?$"/>
+        </module>
+        <module name="MethodName"/>
+        <module name="PackageName"/>
+        <module name="ParameterName"/>
+        <module name="StaticVariableName"/>
+        <module name="TypeName"/>
+
+        <!-- WHITESPACE -->
+        <!-- See https://checkstyle.sourceforge.io/checks/whitespace/index.html -->
+        <!-- Check for spacing within empty for, such as for (; i < j; i++) -->
+        <module name="EmptyForIteratorPad"/>
+        <!-- White spacing for generics -->
+        <module name="GenericWhitespace"/>
+        <!-- Method parameters -->
+        <module name="MethodParamPad"/>
+        <!-- Each declaration on its own line -->
+        <module name="MultipleVariableDeclarations"/>
+        <!-- No white space after ~, decrement, ., ++, !, unary -, unary + -->
+        <module name="NoWhitespaceAfter">
+            <property name="tokens" value="BNOT, DEC, DOT, INC, LNOT, UNARY_MINUS, UNARY_PLUS" />
+        </module>
+        <!-- No white space before (defaults to ;, post decrement,  post ++) -->
+        <module name="NoWhitespaceBefore"/>
+        <!-- Each statement on its own line -->
+        <module name="OneStatementPerLine"/>
+        <!-- Operators are wrapped correctly -->
+        <module name="OperatorWrap">
+            <!-- Default subset of tokens to check against, without + since IntelliJ defaults to -->
+            <!-- adding + at the end of the line when doing multi-line string concatenation -->
+            <property name="tokens"
+                value="QUESTION, COLON, EQUAL, NOT_EQUAL, DIV, MINUS, STAR, MOD, SR, BSR, GE, GT, SL, LE, LT,
+                BXOR, BOR, LOR, BAND, LAND, TYPE_EXTENSION_AND, LITERAL_INSTANCEOF"/>
+            <property name="option" value="NL"/>
+        </module>
+        <!-- Padding around parenthesis is normal -->
+        <module name="ParenPad"/>
+        <!-- Check for trailing spaces (outside of comments) -->
+        <module name="RegexpSinglelineJava">
+            <property name="format" value="\s+$"/>
+            <property name="message" value="Line has trailing spaces."/>
+            <property name="ignoreComments" value="true"/>
+        </module>
+        <!-- Whitespace where you'd expect to find it -->
+        <module name="WhitespaceAfter"/>
+        <!-- Enforce WhitespaceAround the usual tokens, except GENERIC_*. -->
+        <module name="WhitespaceAround">
+            <property
+                    name="tokens"
+                    value="ASSIGN, BAND, BAND_ASSIGN, BOR, BOR_ASSIGN, BSR,
+                    BSR_ASSIGN, BXOR, BXOR_ASSIGN, COLON, DIV, DIV_ASSIGN,
+                    EQUAL, GE, GT, LAND, LCURLY, LE, LITERAL_ASSERT,
+                    LITERAL_CATCH, LITERAL_DO, LITERAL_ELSE, LITERAL_FINALLY,
+                    LITERAL_FOR, LITERAL_IF, LITERAL_RETURN,
+                    LITERAL_SYNCHRONIZED, LITERAL_TRY, LITERAL_WHILE, LOR,
+                    LT, MINUS, MINUS_ASSIGN, MOD, MOD_ASSIGN, NOT_EQUAL,
+                    PLUS, PLUS_ASSIGN, QUESTION, RCURLY, SL, SLIST, SL_ASSIGN,
+                    SR, SR_ASSIGN, STAR, STAR_ASSIGN, TYPE_EXTENSION_AND"/>
+        </module>
+
+        <!-- Allow suppression of rules with @SuppressWarnings annotation. -->
+        <!-- It's better to intentionally suppress particular warnings, than to disable failOnError entirely. -->
+        <module name="SuppressWarningsHolder"/>
+    </module>
+    <module name="SuppressWarningsFilter"/>
+
+</module>
