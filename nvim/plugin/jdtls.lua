@@ -225,6 +225,13 @@ local function jdtls_setup(event)
           enabled = "all",
         },
       },
+      format = {
+        enabled = true,
+        settings = {
+          profile = "Personal",
+          url = os.getenv("HOME") .. "/.config/eclipse/eclipse-java-formatting-style.xml",
+        },
+      },
       signatureHelp = {
         enabled = true,
         description = {
