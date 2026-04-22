@@ -25,3 +25,5 @@ pyrightconfig.json
 
 # vim-obsession
 Session.vim
+
+# vim: filetype=gitignore

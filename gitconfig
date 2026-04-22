@@ -34,8 +34,4 @@
 [fetch]
     autofetch-interval = 10 minutes ago
 
-# Other possible Git configurations.
-# - Set the default editor (nano, VS Code, etc.)
-# - Customize color output
-# - Create aliases (shortcuts for Git subcommands)
-# - Add endpoint shortcuts for commonly used URLs
+# vim: filetype=gitconfig
