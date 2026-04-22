@@ -8,8 +8,6 @@ brew "tpm"
 cask "android-file-transfer"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
-# OpenJDK distribution from Amazon
-cask "corretto"
 # Voice and text chat software
 cask "discord"
 # Web browser
