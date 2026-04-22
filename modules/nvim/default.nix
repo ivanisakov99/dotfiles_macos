@@ -12,6 +12,7 @@ in
       tree-sitter
       fzf
       ripgrep
+      fd
     ];
 
     file = {
