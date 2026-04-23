@@ -68,6 +68,10 @@ return {
           "snippets",
           "buffer",
         },
+
+        providers = {},
+
+        per_filetype = {},
       },
 
       -- (Default) Rust fuzzy matcher for typo resistance and significantly better performance
