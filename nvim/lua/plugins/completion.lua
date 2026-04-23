@@ -69,7 +69,14 @@ return {
           "buffer",
         },
 
-        providers = {},
+        providers = {
+          snippets = {
+            opts = {
+              -- Disable the "all" snippets which gives useless stuff like the 'date' snippet
+              global_snippets = {},
+            },
+          },
+        },
 
         per_filetype = {},
       },
