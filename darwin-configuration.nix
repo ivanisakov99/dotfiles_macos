@@ -62,6 +62,11 @@ in
   nixpkgs.hostPlatform = "aarch64-darwin";
 
   system.defaults = {
+
+    ActivityMonitor = {
+      IconType = 6;
+    };
+
     CustomSystemPreferences = {
     };
 
