@@ -6,12 +6,12 @@ if [[ "$(uname)" = *Darwin* ]]; then
   else
     BREW_PREFIX="/usr/local"
   fi
-else
-  BREW_PREFIX="/home/linuxbrew/.linuxbrew"
 fi
 
-# Set PATH, MANPATH, etc., for Homebrew.
-eval "$($BREW_PREFIX/bin/brew shellenv)"
+if [ -d "$BREW_PREFIX" ]; then
+  # Set PATH, MANPATH, etc., for Homebrew.
+  eval "$($BREW_PREFIX/bin/brew shellenv)"
+fi
 
 SOURCE="${(%):-%N}" # For Bash, use "${BASH_SOURCE[0]}"
 while [ -h "$SOURCE" ]; do # Resolve $SOURCE until the file is no longer a symlink
