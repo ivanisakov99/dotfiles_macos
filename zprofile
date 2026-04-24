@@ -22,3 +22,5 @@ while [ -h "$SOURCE" ]; do # Resolve $SOURCE until the file is no longer a symli
 done
 DOTFILES_DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
 export DOTFILES_DIR
+
+# vim: filetype=zsh

@@ -102,3 +102,5 @@ source "$HOME"/.iterm2_shell_integration.zsh
 
 # Set up fzf key bindings and fuzzy completion
 source <(fzf --zsh)
+
+# vim: filetype=zsh
