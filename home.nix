@@ -8,6 +8,7 @@
   # Auto upgrade Nix to the unstable version
   # https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/package-management/nix/default.nix#L284
   nix.package = pkgs.nixVersions.latest;
+  nixpkgs.config.allowUnfree = true;
 
   nix.settings = {
     # Enable flakes globally
