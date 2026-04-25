@@ -51,14 +51,14 @@ typeset -U path
 export path=(
   "$HOME/.local/bin"
   "$HOME/.nix-profile/bin"
-  $path
+  "${path[@]}"
 )
 
 typeset -U fpath
 export fpath=(
   "$HOMEBREW_PREFIX/share/zsh/site-functions"
   "$HOMEBREW_PREFIX/share/zsh-completions"
-  $fpath
+  "${fpath[@]}"
 )
 
 # Write Handy Functions
