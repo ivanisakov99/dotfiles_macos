@@ -34,8 +34,6 @@ cask "rectangle"
 cask "stats"
 # Video game digital distribution service
 cask "steam"
-# Open-source code editor
-cask "visual-studio-code"
 # Video communication and virtual meeting platform
 cask "zoom"
 mas "Keynote", id: 361285480

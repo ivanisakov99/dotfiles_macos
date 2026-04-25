@@ -52,7 +52,6 @@ export path=(
   "$HOME/.local/bin"
   "$HOME/.nix-profile/bin"
   $path
-  "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 )
 
 typeset -U fpath
