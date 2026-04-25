@@ -10,13 +10,15 @@
   nix.package = pkgs.nixVersions.latest;
   nixpkgs.config.allowUnfree = true;
 
-  nix.settings = {
-    # Enable flakes globally
-    experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
-  };
+  nix.gc.automatic = true;
+
+  #nix.settings = {
+  #  # Enable flakes globally
+  #  experimental-features = [
+  #    "nix-command"
+  #    "flakes"
+  #  ];
+  #};
 
   home.stateVersion = "24.11";
 
