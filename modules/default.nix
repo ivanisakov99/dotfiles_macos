@@ -14,6 +14,7 @@
     ./opencode
     ./packages
     ./programs
+    ./ssh
     ./tmux
   ];
 }
