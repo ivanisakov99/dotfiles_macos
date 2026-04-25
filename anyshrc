@@ -25,6 +25,8 @@
 # LONG_TITLE="YES"                       # Set a longer title, including host and more path
 export GREP_COLOR=${GREP_COLOR:-1;35}    # Set the colour for grep matches
 
+export DIRSTACKSIZE=20 # number of directories in your pushd/popd stack
+
 #################### Coloring matters ########################
 # Color codes: 00;{30,31,32,33,34,35,36,37} and 01;{30,31,32,33,34,35,36,37}
 # are actually just color palette items (1-16 in gnome-terminal profile)
