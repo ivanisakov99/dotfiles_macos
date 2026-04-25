@@ -15,6 +15,12 @@ Run:
 xcode-select --install
 ```
 
+Accept the Xcode licence:
+
+```sh
+sudo xcodebuild -license accept
+```
+
 ### (For ARM Macs) Install Rosetta 2
 
 Run:
