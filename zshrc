@@ -30,8 +30,8 @@ HISTFILE="$HOME/.history"
 setopt histignoredups          # Ignore duplicates of the previous event
 
 # Create Aliases
-alias ls='ls -GF'
-alias ll='ls -laGFh'
+alias ls='ls -F --color=auto'
+alias ll='ls -laFh --color=auto'
 alias bbd="brew bundle dump --force --describe --global --no-vscode"
 alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
