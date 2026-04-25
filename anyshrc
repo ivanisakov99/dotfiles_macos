@@ -38,7 +38,7 @@ LS_COLORS_NORM='no=00:fi=00:di=00;34:ln=00;36:pi=40;33:so=00;35:do=00;35:bd=40;3
 MY_LS_COLORS=${MY_LS_COLORS:-LS_COLORS_BOLD}
 eval export LS_COLORS=\${$MY_LS_COLORS}
 
-######################### User functions #############################
+#################### Program environment vars ########################
 
 # Silently "git fetch" if there have been no fetches recently
 #
@@ -56,7 +56,7 @@ function __git_maybe_fetch() {
 
           TEST_FILE="$(git rev-parse --git-dir)/FETCH_HEAD"
 
-          MTIME="$(gstat -c %Y "$TEST_FILE" 2>/dev/null)"
+          MTIME="$(stat -c %Y "$TEST_FILE" 2>/dev/null)"
           TIME="$(date -d "$INTERVAL" +%s)"
 
           if [ "${MTIME:-0}" -lt "$TIME" ]; then
