@@ -43,27 +43,27 @@ ZSH_THEME='vcs_info'
 source "$DOTFILES_DIR/zsh.d/themes/$ZSH_THEME.zsh"
 
 if [[ -n "$ENABLE_VCS_INFO" ]]; then
-  source "$DOTFILES_DIR/zsh.d/vcs_info.zsh"
+    source "$DOTFILES_DIR/zsh.d/vcs_info.zsh"
 fi
 
 # Add Locations to $path Array
 typeset -U path
 export path=(
-  "$HOME/.local/bin"
-  "$HOME/.nix-profile/bin"
-  "${path[@]}"
+    "$HOME/.local/bin"
+    "$HOME/.nix-profile/bin"
+    "${path[@]}"
 )
 
 typeset -U fpath
 export fpath=(
-  "$HOMEBREW_PREFIX/share/zsh/site-functions"
-  "$HOMEBREW_PREFIX/share/zsh-completions"
-  "${fpath[@]}"
+    "$HOMEBREW_PREFIX/share/zsh/site-functions"
+    "$HOMEBREW_PREFIX/share/zsh-completions"
+    "${fpath[@]}"
 )
 
 # Write Handy Functions
 function mkcd() {
-  mkdir -p "$@" && cd "$_" || return 1
+    mkdir -p "$@" && cd "$_" || return 1
 }
 
 ######################### Completion #################################
