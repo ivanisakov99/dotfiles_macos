@@ -56,6 +56,7 @@ export path=(
 
 typeset -U fpath
 export fpath=(
+    "/Applications/Ghostty.app/Contents/Resources/zsh/site-functions"
     "$HOMEBREW_PREFIX/share/zsh/site-functions"
     "$HOMEBREW_PREFIX/share/zsh-completions"
     "${fpath[@]}"
