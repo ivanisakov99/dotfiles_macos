@@ -15,7 +15,6 @@ return {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
         opts = {
           ensure_installed = {
-            "jdtls",
             "java-test",
             "java-debug-adapter",
           },

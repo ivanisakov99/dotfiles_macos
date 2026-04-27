@@ -35,9 +35,9 @@ local function get_jdtls_paths()
 
   path.data_dir = vim.fn.stdpath("cache") .. "/nvim-jdtls"
 
-  local jdtls_install = vim.fn.stdpath("data") .. "/mason/packages/jdtls"
+  local jdtls_install = os.getenv("HOME") .. "/.local/share/jdtls/share/java/jdtls"
 
-  path.java_agent = jdtls_install .. "/lombok.jar"
+  path.java_agent = os.getenv("HOME") .. "/.local/share/lombok/share/java/lombok.jar"
   path.launcher_jar = vim.fn.glob(jdtls_install .. "/plugins/org.eclipse.equinox.launcher_*.jar")
 
   if vim.fn.has("mac") == 1 then
@@ -160,6 +160,7 @@ local function jdtls_setup(event)
 
   -- The command that starts the language server
   -- See: https://github.com/eclipse/eclipse.jdt.ls#running-from-the-command-line
+  -- NOTE: Technically we could use the `jdtls` wrapper script to kick-start the JVM, but this way is more flexible
   local cmd = {
     -- 💀
     find_java(),
@@ -167,6 +168,10 @@ local function jdtls_setup(event)
     "-Declipse.application=org.eclipse.jdt.ls.core.id1",
     "-Dosgi.bundles.defaultStartLevel=4",
     "-Declipse.product=org.eclipse.jdt.ls.core.product",
+    "-Dosgi.checkConfiguration=true",
+    "-Dosgi.sharedConfiguration.area=" .. path.platform_config,
+    "-Dosgi.sharedConfiguration.area.readOnly=true",
+    "-Dosgi.configuration.cascaded=true",
     "-Dlog.protocol=true",
     "-Dlog.level=ALL",
     "-javaagent:" .. path.java_agent,
@@ -180,10 +185,6 @@ local function jdtls_setup(event)
     -- 💀
     "-jar",
     path.launcher_jar,
-
-    -- 💀
-    "-configuration",
-    path.platform_config,
 
     -- 💀
     "-data",

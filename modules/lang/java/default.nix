@@ -14,6 +14,9 @@ in
     ];
 
     file = {
+      ".local/share/lombok".source = config.lib.file.mkOutOfStoreSymlink "${pkgs.lombok}";
+      ".local/share/jdtls".source = config.lib.file.mkOutOfStoreSymlink "${pkgs.jdt-language-server}";
+
       ".config/checkstyle".source = mkDotfilesSymlink "checkstyle";
       ".config/eclipse".source = mkDotfilesSymlink "eclipse";
     };
