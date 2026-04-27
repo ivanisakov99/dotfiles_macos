@@ -12,20 +12,12 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    dependencies = {
-      {
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
-        opts = {
-          ensure_installed = {
-            "jsonls",
-            "jqls",
-          },
-        },
-      },
-    },
     opts = {
       servers = {
-        jsonls = {},
+        jsonls = {
+          ---@type lspconfig.settings.jsonls
+          settings = {},
+        },
         jqls = {},
       },
     },
