@@ -76,6 +76,18 @@ sh <(curl -L https://nixos.org/nix/install)
 > sudo mkdir -m 0755 /nix && sudo chown ivan /nix
 > ```
 
+## Post-installation
+
+### Safari
+
+* Hover previews for links:
+
+    Enable `Safari` > `View` > `Show Status Bar`.
+
+* Develop menu:
+
+    Enable `Safari` > `Settings` > `Advanced` > `Show features for web developers`.
+
 ## Upgrading
 
 * `nix-darwin`
