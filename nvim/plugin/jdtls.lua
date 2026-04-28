@@ -99,14 +99,14 @@ local function get_jdtls_paths()
 end
 
 local function enable_codelens(bufnr)
-  pcall(vim.lsp.codelens.refresh)
+  pcall(vim.lsp.codelens.enable)
 
   vim.api.nvim_create_autocmd("BufWritePost", {
     buffer = bufnr,
     group = java_cmds,
     desc = "refresh codelens",
     callback = function()
-      pcall(vim.lsp.codelens.refresh)
+      pcall(vim.lsp.codelens.enable)
     end,
   })
 end
