@@ -81,5 +81,20 @@ return {
         print(vim.inspect(vim.lsp.buf.list_workspace_folders()))
       end, options)
     end)
+
+    vim.api.nvim_create_user_command("LspInfo", [[checkhealth vim.lsp]], {
+      desc = "Show LSP info",
+    })
+
+    vim.api.nvim_create_user_command("LspLog", function()
+      local log_path = vim.fs.joinpath(vim.fn.stdpath("state"), "lsp.log")
+      vim.cmd(string.format("edit %s", log_path))
+    end, {
+      desc = "Show LSP log",
+    })
+
+    vim.api.nvim_create_user_command("LspRestart", [[lsp restart]], {
+      desc = "Restart LSP",
+    })
   end,
 }
