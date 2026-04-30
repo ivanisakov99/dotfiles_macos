@@ -51,6 +51,11 @@ in
   # Enable alternative shell support in nix-darwin.
   # programs.fish.enable = true;
 
+  # Postpone compinit as $fpath gets modified later
+  programs.zsh.enableGlobalCompInit = false;
+  # And init bashcompinit later, as it needs to be invoked after compinit
+  programs.zsh.enableBashCompletion = false;
+
   system.primaryUser = "${config.username}";
 
   # Set Git commit hash for darwin-version.

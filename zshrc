@@ -1,3 +1,5 @@
+#zmodload zsh/zprof # Start profiling
+
 # Set Variables
 
 # Syntax highlighting for man pages using bat
@@ -7,9 +9,10 @@ export NULLCMD=bat
 
 source "$DOTFILES_DIR"/anyshrc
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" ] && \. "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" # This loads nvm
-[ -s "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" # This loads nvm bash_completion
+# TODO: Investigate why it's slowing down shells so much, and improve if possible
+#export NVM_DIR="$HOME/.nvm"
+#[ -s "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" ] && \. "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" # This loads nvm
+#[ -s "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" # This loads nvm bash_completion
 
 # Change ZSH Options
 setopt ALWAYS_TO_END           # Push that cursor on completions.
@@ -67,6 +70,17 @@ function mkcd() {
     mkdir -p "$@" && cd "$_" || return 1
 }
 
+autoload zmv
+alias 'zcp=noglob zmv -W -C'
+alias 'zln=noglob zmv -W -L'
+alias 'zmv=noglob zmv -W -M'
+
+source "$HOME/.nix-profile/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+source "$HOME"/.iterm2_shell_integration.zsh
+
+# Set up fzf key bindings and fuzzy completion
+source <(fzf --zsh)
+
 ######################### Completion #################################
 # These are some (mostly) sane defaults, if you want your own settings, I
 # recommend using `compinstall` to choose them. See 'man zshcompsys' for more
@@ -92,15 +106,6 @@ compinit
 
 # End of lines added by compinstall
 
-autoload zmv
-alias 'zcp=noglob zmv -W -C'
-alias 'zln=noglob zmv -W -L'
-alias 'zmv=noglob zmv -W -M'
-
-source "$HOME/.nix-profile/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
-source "$HOME"/.iterm2_shell_integration.zsh
-
-# Set up fzf key bindings and fuzzy completion
-source <(fzf --zsh)
+#zprof # End profiling
 
 # vim: filetype=zsh
