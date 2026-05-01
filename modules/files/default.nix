@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, ... }:
 let
   mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
 in
@@ -13,10 +13,5 @@ in
     ".editorconfig".source = mkDotfilesSymlink "editorconfig";
 
     ".config/ghostty".source = mkDotfilesSymlink "ghostty";
-
-    ".iterm2_shell_integration.zsh".source = pkgs.fetchurl {
-      url = "https://iterm2.com/shell_integration/zsh";
-      sha256 = "kQJ8bVIh7nEjYJ6OWqiEDqIY+YWD5RbD1CXV+KKyDno=";
-    };
   };
 }

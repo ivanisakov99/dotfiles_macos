@@ -117,7 +117,6 @@ in
         "/Applications/Pages Creator Studio.app"
         "/Applications/Numbers Creator Studio.app"
         "/Applications/Keynote Creator Studio.app"
-        "/Applications/iTerm.app"
         "/Applications/Ghostty.app"
         "/System/Applications/System Settings.app"
         "/System/Applications/Utilities/Activity Monitor.app"

@@ -16,8 +16,6 @@ cask "firefox"
 cask "ghostty"
 # Web browser
 cask "google-chrome"
-# Terminal emulator as alternative to Apple's Terminal app
-cask "iterm2"
 # JetBrains tools manager
 cask "jetbrains-toolbox"
 # Software for Logitech devices
