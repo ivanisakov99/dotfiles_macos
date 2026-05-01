@@ -14,6 +14,7 @@
     ./rust
     ./shell
     ./toml
+    ./xml
     ./yaml
   ];
 }
