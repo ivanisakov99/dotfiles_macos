@@ -28,11 +28,12 @@
   home.username = config.username;
   home.homeDirectory = "${config.home_dir_prefix}/${config.username}";
 
-  home.sessionVariables = {
-    SSL_CERT_FILE = config.ca_bundle;
-    NIX_SSL_CERT_FILE = config.ca_bundle;
-    REQUESTS_CA_BUNDLE = config.ca_bundle;
-  };
+  # NOTE: This rewrites cert variables on every regeneration, which causes issues when running in tmux
+  #home.sessionVariables = {
+  #  SSL_CERT_FILE = config.ca_bundle;
+  #  NIX_SSL_CERT_FILE = config.ca_bundle;
+  #  REQUESTS_CA_BUNDLE = config.ca_bundle;
+  #};
 
   home.activation.customDirs =
     lib.hm.dag.entryAfter [ "installPackages" ] # Bash
