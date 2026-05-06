@@ -50,7 +50,9 @@ let
     #  https://github.com/Homebrew/homebrew-bundle/issues/474
     text = # Bash
       ''
+        export HOMEBREW_CASK_OPTS="--no-quarantine"
         ${brewPrefix}/bin/brew bundle --verbose --global
+        unset HOMEBREW_CASK_OPTS
       '';
   };
 
