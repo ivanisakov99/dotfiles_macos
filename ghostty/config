@@ -6,3 +6,6 @@ cursor-style-blink = true
 shell-integration-features = no-cursor
 
 mouse-hide-while-typing = true
+
+auto-update = download
+auto-update-channel = stable
