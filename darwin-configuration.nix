@@ -89,6 +89,8 @@ in
       AppleMeasurementUnits = "Centimeters";
       AppleMetricUnits = 1;
       AppleTemperatureUnit = "Celsius";
+
+      "com.apple.sound.beep.feedback" = 1;
     };
 
     controlcenter = {
