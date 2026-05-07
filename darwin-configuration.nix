@@ -140,6 +140,7 @@ in
       show-recents = true;
 
       showAppExposeGestureEnabled = true;
+      showDesktopGestureEnabled = true;
 
       # Dock size
       tilesize = 32;
