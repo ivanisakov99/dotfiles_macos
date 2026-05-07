@@ -149,16 +149,17 @@ in
     };
 
     finder = {
-      # Finder: Show path bar
-      ShowPathbar = true;
-
-      # Finder: Keep folders on top
-      _FXSortFoldersFirst = false;
 
       # Change the default finder view.
       # “icnv” = Icon view, “Nlsv” = List view, “clmv” = Column View, “Flwv” = Gallery View.
       # The default is icnv.
       FXPreferredViewStyle = "Nlsv";
+
+      # Finder: Show path bar
+      ShowPathbar = true;
+
+      # Finder: Keep folders on top
+      _FXSortFoldersFirst = false;
     };
 
     menuExtraClock = {
