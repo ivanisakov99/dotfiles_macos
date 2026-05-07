@@ -156,6 +156,8 @@ in
       # The default is icnv.
       FXPreferredViewStyle = "Nlsv";
 
+      NewWindowTarget = "Documents";
+
       # Finder: Show path bar
       ShowPathbar = true;
 
