@@ -178,6 +178,8 @@ in
     trackpad = {
       Clicking = true;
       TrackpadCornerSecondaryClick = 2;
+
+      TrackpadTwoFingerFromRightEdgeSwipeGesture = 3;
     };
   };
 }
