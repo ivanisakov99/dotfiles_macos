@@ -13,8 +13,5 @@
     zsh-syntax-highlighting
     nano
     dos2unix
-
-    # Languages
-    nodejs
   ];
 }

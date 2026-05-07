@@ -9,6 +9,7 @@
     ./lua
     ./markdown
     ./nix
+    ./node
     ./python
     ./ruby
     ./rust
