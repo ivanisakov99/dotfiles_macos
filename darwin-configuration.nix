@@ -141,6 +141,7 @@ in
 
       showAppExposeGestureEnabled = true;
       showDesktopGestureEnabled = true;
+      showMissionControlGestureEnabled = true;
 
       # Dock size
       tilesize = 32;
