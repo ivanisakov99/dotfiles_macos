@@ -101,6 +101,8 @@ in
     };
 
     dock = {
+      enable-spring-load-actions-on-all-items = true;
+
       # Mission Control: Group windows by application
       expose-group-apps = true;
 
