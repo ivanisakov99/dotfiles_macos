@@ -135,6 +135,8 @@ in
         "/System/Applications/iPhone Mirroring.app"
       ];
 
+      show-process-indicators = true;
+
       # Dock size
       tilesize = 32;
 
