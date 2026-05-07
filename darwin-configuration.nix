@@ -161,6 +161,8 @@ in
       # Finder: Show path bar
       ShowPathbar = true;
 
+      ShowStatusBar = true;
+
       # Finder: Keep folders on top
       _FXSortFoldersFirst = false;
     };
