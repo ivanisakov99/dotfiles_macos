@@ -90,6 +90,7 @@ in
       AppleEnableSwipeNavigateWithScrolls = true;
 
       AppleICUForce24HourTime = true;
+      AppleInterfaceStyleSwitchesAutomatically = true;
     };
 
     controlcenter = {
