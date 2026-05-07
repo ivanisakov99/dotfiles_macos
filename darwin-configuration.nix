@@ -91,6 +91,7 @@ in
 
       AppleICUForce24HourTime = true;
       AppleInterfaceStyleSwitchesAutomatically = true;
+      AppleMeasurementUnits = "Centimeters";
     };
 
     controlcenter = {
