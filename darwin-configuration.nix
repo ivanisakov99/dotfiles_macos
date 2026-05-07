@@ -139,6 +139,8 @@ in
       show-process-indicators = true;
       show-recents = true;
 
+      showAppExposeGestureEnabled = true;
+
       # Dock size
       tilesize = 32;
 
