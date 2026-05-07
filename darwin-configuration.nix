@@ -113,6 +113,9 @@ in
       mineffect = "genie";
       minimize-to-application = true;
 
+      # Mission Control: Do not rearrange Spaces
+      mru-spaces = false;
+
       persistent-apps = [
         "/System/Applications/Apps.app"
         "/Applications/Safari.app"
