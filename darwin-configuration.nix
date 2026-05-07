@@ -171,7 +171,6 @@ in
 
     menuExtraClock = {
       Show24Hour = true;
-      ShowAMPM = false;
 
       # Options:
       # 0: When space allows
