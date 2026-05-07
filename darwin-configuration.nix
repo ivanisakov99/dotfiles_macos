@@ -78,11 +78,6 @@ in
     };
 
     CustomUserPreferences = {
-      # NOTE: Replacement for "system.defaults.trackpad.TrackpadRightClick"
-      "com.apple.AppleMultitouchTrackpad" = {
-        TrackpadCornerSecondaryClick = 2;
-        TrackpadRightClick = 0;
-      };
     };
 
     NSGlobalDomain = {
@@ -182,6 +177,7 @@ in
 
     trackpad = {
       Clicking = true;
+      TrackpadCornerSecondaryClick = 2;
     };
   };
 }
