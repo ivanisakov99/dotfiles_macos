@@ -86,6 +86,9 @@ in
     };
 
     NSGlobalDomain = {
+      AppleEnableMouseSwipeNavigateWithScrolls = true;
+      AppleEnableSwipeNavigateWithScrolls = true;
+
       AppleICUForce24HourTime = true;
     };
 
