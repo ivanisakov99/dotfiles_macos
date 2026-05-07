@@ -136,6 +136,7 @@ in
       ];
 
       show-process-indicators = true;
+      show-recents = true;
 
       # Dock size
       tilesize = 32;
