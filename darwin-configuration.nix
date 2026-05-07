@@ -163,6 +163,8 @@ in
 
       ShowStatusBar = true;
 
+      _FXEnableColumnAutoSizing = true;
+
       # Finder: Keep folders on top
       _FXSortFoldersFirst = false;
     };
