@@ -93,6 +93,7 @@ in
       AppleInterfaceStyleSwitchesAutomatically = true;
       AppleMeasurementUnits = "Centimeters";
       AppleMetricUnits = 1;
+      AppleTemperatureUnit = "Celsius";
     };
 
     controlcenter = {
