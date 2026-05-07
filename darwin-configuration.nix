@@ -149,6 +149,7 @@ in
     };
 
     finder = {
+      FXDefaultSearchScope = "SCcf";
 
       # Change the default finder view.
       # “icnv” = Icon view, “Nlsv” = List view, “clmv” = Column View, “Flwv” = Gallery View.
