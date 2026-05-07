@@ -70,6 +70,10 @@ in
 
   system.defaults = {
 
+    ".GlobalPreferences" = {
+      "com.apple.mouse.scaling" = 1.5;
+    };
+
     ActivityMonitor = {
       IconType = 6;
     };
@@ -164,6 +168,10 @@ in
 
       # Finder: Keep folders on top
       _FXSortFoldersFirst = false;
+    };
+
+    magicmouse = {
+      MouseButtonMode = "TwoButton";
     };
 
     menuExtraClock = {
