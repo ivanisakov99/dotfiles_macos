@@ -1,6 +1,7 @@
 local M = {}
 
-M._installed = nil
+M._installed = nil ---@type table<string, boolean>?
+M._queries = {} ---@type table<string, boolean>
 
 function M.get_installed(update)
   if M._installed == nil then
@@ -17,6 +18,16 @@ function M.get_installed(update)
   end
 
   return M._installed
+end
+
+---@param lang string
+---@param query string
+function M.supports_query(lang, query)
+  local key = lang .. ":" .. query
+  if M._queries[key] == nil then
+    M._queries[key] = vim.treesitter.query.get(lang, query) ~= nil
+  end
+  return M._queries[key]
 end
 
 function M.available(ft)

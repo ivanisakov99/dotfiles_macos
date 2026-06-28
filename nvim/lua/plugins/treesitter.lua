@@ -46,7 +46,9 @@ return {
           return
         end
 
-        utils.set_option("indentexpr", "v:lua.require'nvim-treesitter'.indentexpr()")
+        if utils.supports_query(lang, "indents") then
+          utils.set_option("indentexpr", "v:lua.require'nvim-treesitter'.indentexpr()")
+        end
 
         --if utils.set_option("foldmethod", "expr") then
         --  utils.set_option("foldexpr", "v:lua.vim.treesitter.foldexpr()")
