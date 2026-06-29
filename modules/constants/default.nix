@@ -51,4 +51,8 @@ in
     type = types.str;
     default = "${CA_BUNDLE}";
   };
+
+  options.mkDotfilesSymlink = mkOption {
+    default = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
+  };
 }

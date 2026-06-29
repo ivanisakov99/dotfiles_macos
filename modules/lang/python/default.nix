@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -15,8 +12,8 @@ in
     ];
 
     file = {
-      ".config/black".source = mkDotfilesSymlink "black/black.toml";
-      ".config/pylintrc".source = mkDotfilesSymlink "pylint/pylintrc.toml";
+      ".config/black".source = config.mkDotfilesSymlink "black/black.toml";
+      ".config/pylintrc".source = config.mkDotfilesSymlink "pylint/pylintrc.toml";
     };
   };
 }

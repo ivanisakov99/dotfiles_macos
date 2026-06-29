@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -10,8 +7,8 @@ in
     ];
 
     file = {
-      ".gitconfig".source = mkDotfilesSymlink "gitconfig";
-      ".gitignore_global".source = mkDotfilesSymlink "gitignore_global";
+      ".gitconfig".source = config.mkDotfilesSymlink "gitconfig";
+      ".gitignore_global".source = config.mkDotfilesSymlink "gitignore_global";
     };
   };
 }

@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -13,8 +10,8 @@ in
     ];
 
     file = {
-      ".config/solargraph/config.yml".source = mkDotfilesSymlink "solargraph/config.yml";
-      ".config/rubocop/config.yml".source = mkDotfilesSymlink "rubocop/config.yml";
+      ".config/solargraph/config.yml".source = config.mkDotfilesSymlink "solargraph/config.yml";
+      ".config/rubocop/config.yml".source = config.mkDotfilesSymlink "rubocop/config.yml";
     };
   };
 }

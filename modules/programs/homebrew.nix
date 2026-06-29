@@ -15,9 +15,6 @@ let
 
   cfg = config.programs.homebrew;
 
-  dotfilesDir = "${config.dotfiles_dir}";
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/${file}";
-
   brewPrefix = if pkgs.stdenv.hostPlatform.isAarch64 then "/opt/homebrew" else "/usr/local";
 
   installScript = pkgs.writeShellApplication {
@@ -86,7 +83,7 @@ in
 
   config = mkIf cfg.enable {
     home = {
-      file.".Brewfile".source = mkDotfilesSymlink "Brewfile";
+      file.".Brewfile".source = config.mkDotfilesSymlink "Brewfile";
 
       activation = {
         installHomebrew =

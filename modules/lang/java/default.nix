@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -17,8 +14,8 @@ in
       ".local/share/lombok".source = config.lib.file.mkOutOfStoreSymlink "${pkgs.lombok}";
       ".local/share/jdtls".source = config.lib.file.mkOutOfStoreSymlink "${pkgs.jdt-language-server}";
 
-      ".config/checkstyle".source = mkDotfilesSymlink "checkstyle";
-      ".config/eclipse".source = mkDotfilesSymlink "eclipse";
+      ".config/checkstyle".source = config.mkDotfilesSymlink "checkstyle";
+      ".config/eclipse".source = config.mkDotfilesSymlink "eclipse";
     };
   };
 }

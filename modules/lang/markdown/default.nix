@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -11,7 +8,7 @@ in
     ];
 
     file = {
-      ".config/markdownlint.yaml".source = mkDotfilesSymlink "markdownlint/markdownlint.yaml";
+      ".config/markdownlint.yaml".source = config.mkDotfilesSymlink "markdownlint/markdownlint.yaml";
     };
   };
 }

@@ -1,7 +1,4 @@
 { pkgs, config, ... }:
-let
-  mkDotfilesSymlink = file: config.lib.file.mkOutOfStoreSymlink "${config.dotfiles_dir}/${file}";
-in
 {
   home = {
     packages = with pkgs; [
@@ -16,7 +13,7 @@ in
     ];
 
     file = {
-      ".config/nvim".source = mkDotfilesSymlink "nvim";
+      ".config/nvim".source = config.mkDotfilesSymlink "nvim";
     };
   };
 }
