@@ -8,6 +8,7 @@
     ./java
     ./json
     ./lua
+    ./make
     ./markdown
     ./nix
     ./node
