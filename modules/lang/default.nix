@@ -3,6 +3,7 @@
   imports = [
     ./c
     ./cmake
+    ./docker
     ./go
     ./java
     ./json

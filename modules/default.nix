@@ -3,6 +3,7 @@
   imports = [
     ./bat
     ./constants
+    ./docker
     ./files
     ./gh
     ./git
