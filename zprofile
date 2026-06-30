@@ -1,4 +1,4 @@
-BREW_PREFIX=
+BREW_PREFIX=''
 
 if [[ "$(uname)" = *Darwin* ]]; then
     if [[ "$(uname -p)" = *arm* ]]; then
