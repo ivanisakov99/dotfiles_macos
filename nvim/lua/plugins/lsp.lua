@@ -93,6 +93,10 @@ return {
       desc = "Show LSP log",
     })
 
+    vim.api.nvim_create_user_command("LspStop", [[lsp stop]], {
+      desc = "Stop LSP",
+    })
+
     vim.api.nvim_create_user_command("LspRestart", [[lsp restart]], {
       desc = "Restart LSP",
     })
