@@ -35,7 +35,7 @@ setopt histignoredups          # Ignore duplicates of the previous event
 # Create Aliases
 alias ls='ls -F --color=auto'
 alias ll='ls -laFh --color=auto'
-alias bbd="brew bundle dump --force --describe --global --no-vscode"
+alias bbd="brew bundle dump --force --global --no-vscode"
 alias trail='<<<${(F)path}'
 alias ftrail='<<<${(F)fpath}'
 alias vim='nvim'
