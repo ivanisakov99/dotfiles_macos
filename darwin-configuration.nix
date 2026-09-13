@@ -147,6 +147,7 @@ in
         "/System/Applications/Messages.app"
         "/System/Applications/FaceTime.app"
         "/Applications/WhatsApp.app"
+        "/Applications/Slack.app"
         "/System/Applications/Calendar.app"
         "/System/Applications/Notes.app"
         "/System/Applications/Reminders.app"

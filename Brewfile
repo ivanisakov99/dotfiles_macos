@@ -28,6 +28,8 @@ cask "obsidian"
 cask "raycast"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# Team communication and collaboration software
+cask "slack"
 # System monitor for the menu bar
 cask "stats"
 # Video game digital distribution service
