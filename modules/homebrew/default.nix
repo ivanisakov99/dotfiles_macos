@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
   programs.homebrew = {
-    enable = pkgs.stdenv.isDarwin;
+    enable = pkgs.stdenv.hostPlatform.isDarwin;
   };
 }
