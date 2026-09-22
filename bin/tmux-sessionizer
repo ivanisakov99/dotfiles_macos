@@ -14,8 +14,18 @@ fi
 if [[ $# -eq 1 ]]; then
     selected="$1"
 else
-    # The / at the end of the root directory is needed if it's a symlink
-    selected="$("$FIND" ~/Developer/ -mindepth 1 -maxdepth 1 -type d | fzf)"
+    declare -a static_workspaces
+    static_workspaces=(
+        "$DOTFILES_DIR"
+    )
+
+    selected="$( \
+        (
+            printf "%s\n" "${static_workspaces[@]}";
+            # The / at the end of the root directory is needed if it's a symlink
+            "$FIND" ~/Developer/ -mindepth 1 -maxdepth 1 -type d
+        ) \
+    | fzf)"
 fi
 
 if [[ -z $selected ]]; then
