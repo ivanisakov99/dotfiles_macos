@@ -14,7 +14,7 @@ return {
         yamlls = {
           ---@type lspconfig.settings.yamlls
           settings = {
-            yamlls = {},
+            yaml = {},
           },
         },
       },
