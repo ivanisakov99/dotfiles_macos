@@ -5,6 +5,7 @@
       ltex-ls-plus
       markdownlint-cli
       python3Packages.pylatexenc
+      marksman
     ];
 
     file = {
