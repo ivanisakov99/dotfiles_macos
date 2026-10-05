@@ -11,7 +11,12 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        solargraph = {},
+        solargraph = {
+          ---@type lspconfig.settings.solargraph
+          settings = {
+            solargraph = {},
+          },
+        },
       },
     },
   },
