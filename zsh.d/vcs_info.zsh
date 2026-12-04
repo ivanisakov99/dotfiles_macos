@@ -5,25 +5,34 @@ zstyle ':vcs_info:*' formats ' [%b%u%c]%m'
 zstyle ':vcs_info:*' stagedstr '+'
 zstyle ':vcs_info:*' unstagedstr '*'
 zstyle ':vcs_info:*' actionformats ' [%a|%b%u%c]'
-zstyle -e ':vcs_info:git:*' \
-    check-for-changes 'vcs_info-cfc && reply=( true ) || reply=( false )'
+zstyle ':vcs_info:git:*' check-for-changes false
 
 if [[ -n "$VCS_INFO_SHOW_TRACKING_BRANCH" ]]; then
-    zstyle ':vcs_info:git*+set-message:*' hooks git-untracked git-st git-remotebranch
+    zstyle ':vcs_info:git*+set-message:*' hooks git-worktree-status git-untracked git-st git-remotebranch
 else
-    zstyle ':vcs_info:git*+set-message:*' hooks git-untracked git-st
+    zstyle ':vcs_info:git*+set-message:*' hooks git-worktree-status git-untracked git-st
 fi
 
-# Override this method to selectively disable VCS_INFO to check for changes
-# for large repositories. Use $PWD to get the repo dir
-function vcs_info-cfc() {
-    return 0
+# Replaces `check-for-changes`. Reads staged/unstaged state from cached git status
+function +vi-git-worktree-status() {
+    [[ -z "$_vcs_info_git_status" ]] && return
+
+    # Porcelain V2: Changed entries start with '1' or '2', index state is col 2, worktree is col 3
+    if [[ "$_vcs_info_git_status" =~ $'\n1 [^.]. ' || \
+          "$_vcs_info_git_status" =~ $'\n2 [^.]. ' ]]; then
+        hook_com[staged]+='+'
+    fi
+    if [[ "$_vcs_info_git_status" =~ $'\n1 .[^.] ' || \
+          "$_vcs_info_git_status" =~ $'\n2 .[^.] ' ]]; then
+        hook_com[unstaged]+='*'
+    fi
 }
 
 # Reference https://stackoverflow.com/questions/49744179/zsh-vcs-info-how-to-indicate-if-there-are-untracked-files-in-git
 function +vi-git-untracked() {
-    if [[ $(git rev-parse --is-inside-work-tree 2>/dev/null) == 'true' ]] &&
-            git status --porcelain | grep '??' &>/dev/null; then
+    [[ -z "$_vcs_info_git_status" ]] && return
+
+    if [[ "$_vcs_info_git_status" == *$'\n? '* ]]; then
         # This will show the marker if there are any untracked files in repo.
         # If instead you want to show the marker only if there are untracked
         # files in $PWD, use:
@@ -37,17 +46,16 @@ function +vi-git-untracked() {
 ### git: Show +N/-N when your local branch is ahead-of or behind remote HEAD.
 # Make sure you have added misc to your 'formats':  %m
 function +vi-git-st() {
-    local ahead behind
+    [[ -z "$_vcs_info_git_status" ]] && return
+
+    local ahead behind ab_line
     local -a gitstatus
 
-    # for git prior to 1.7
-    # ahead=$(git rev-list origin/${hook_com[branch]}..HEAD | wc -l)
-    ahead=$(git rev-list ${hook_com[branch]}@{upstream}..HEAD 2>/dev/null | wc -l | tr -d ' ')
+    ab_line=${${(M)${(f)_vcs_info_git_status}:#'# branch.ab '*}[1]}
+    ahead=${ab_line##*+}; ahead=${ahead%% *}
     (("$ahead")) && gitstatus+=("↑ ${ahead}")
 
-    # for git prior to 1.7
-    # behind=$(git rev-list HEAD..origin/${hook_com[branch]} | wc -l)
-    behind=$(git rev-list HEAD..${hook_com[branch]}@{upstream} 2>/dev/null | wc -l | tr -d ' ')
+    behind=${ab_line##*-}
     (("$behind")) && gitstatus+=("↓ ${behind}")
 
     if [[ -n "$gitstatus" ]]; then
@@ -57,11 +65,14 @@ function +vi-git-st() {
 
 ### git: Show remote branch name for remote-tracking branches
 function +vi-git-remotebranch() {
-    local remote
+    [[ -z "$_vcs_info_git_status" ]] && return
+
+    local remote upstream_line
 
     # Are we on a remote-tracking branch?
-    remote=${$(git rev-parse --verify ${hook_com[branch]}@{upstream} \
-        --symbolic-full-name 2>/dev/null)/refs\/remotes\/}
+    upstream_line=${${(M)${(f)_vcs_info_git_status}:#'# branch.upstream '*}[1]}
+    remote=${upstream_line##* } # everything after last space
+    [[ -z "$remote" ]] && return
 
     # Only show the name of the tracking branch if it differs from the name
     # of the local branch
@@ -79,6 +90,11 @@ function +vi-git-remotebranch() {
 }
 
 function precmd_vcs_info() {
+    # Run ONE git call and cache it for all hooks to consume
+    if ! _vcs_info_git_status=$(git status --porcelain=v2 --branch 2>/dev/null); then
+        _vcs_info_git_status=''
+    fi
+
     vcs_info
     psvar=()
     [[ -n $vcs_info_msg_0_ ]] && psvar[1]="$vcs_info_msg_0_"
