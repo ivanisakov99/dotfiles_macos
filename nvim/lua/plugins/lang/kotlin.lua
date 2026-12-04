@@ -7,4 +7,17 @@ return {
       },
     },
   },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        kotlin_language_server = {
+          ---@type lspconfig.settings.kotlin_language_server
+          settings = {
+            kotlin = {},
+          },
+        },
+      },
+    },
+  },
 }

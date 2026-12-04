@@ -8,6 +8,7 @@
     ./go
     ./java
     ./json
+    ./kotlin
     ./lua
     ./make
     ./markdown
