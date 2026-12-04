@@ -4,6 +4,8 @@
     packages = with pkgs; [
       git
       git-lfs
+
+      delta
     ];
 
     file = {
