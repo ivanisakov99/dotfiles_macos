@@ -9,6 +9,9 @@ return {
       legacy_highlights = true,
       migrations = true,
     },
+    styles = {
+      italic = false,
+    },
     -- TODO: Check rose-pine's issues for this
     highlight_groups = {
       --["@lsp.type.modifier.java"] = { fg = "@keyword" },
