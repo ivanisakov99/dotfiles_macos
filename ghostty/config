@@ -9,3 +9,5 @@ mouse-hide-while-typing = true
 
 auto-update = download
 auto-update-channel = stable
+
+window-save-state = always
