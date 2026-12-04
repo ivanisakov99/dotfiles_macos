@@ -17,6 +17,7 @@ else
     declare -a static_workspaces
     static_workspaces=(
         "$DOTFILES_DIR"
+        "$HOME/Documents/Obsidian Vault"
     )
 
     selected="$( \
