@@ -16,5 +16,7 @@
     zsh-syntax-highlighting
     nano
     dos2unix
+    btop
+    htop
   ];
 }
