@@ -11,6 +11,8 @@
 
     file = {
       ".config/markdownlint.yaml".source = config.mkDotfilesSymlink "markdownlint/markdownlint.yaml";
+      "Library/Application Support/marksman/config.toml".source =
+        config.mkDotfilesSymlink "marksman/config.toml";
     };
   };
 }
