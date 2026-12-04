@@ -11,6 +11,8 @@
       (lib.hiPrio gotools)
 
       golangci-lint
+
+      delve
     ];
   };
 }
