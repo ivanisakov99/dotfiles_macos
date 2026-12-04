@@ -14,7 +14,14 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        gopls = {},
+        ---@type vim.lsp.Config
+        gopls = {
+          ---@type lspconfig.settings.gopls
+          settings = {
+            go = {},
+            gopls = {},
+          },
+        },
       },
     },
   },
