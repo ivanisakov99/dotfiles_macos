@@ -6,6 +6,7 @@
       markdownlint-cli
       python3Packages.pylatexenc
       marksman
+      markdown-toc
     ];
 
     file = {
