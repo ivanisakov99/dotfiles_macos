@@ -1,6 +1,13 @@
 [user]
     name = Ivan Isakov
     email = 60196280+ivanisakov99@users.noreply.github.com
+    signingkey = ~/.ssh/id_ed25519.pub
+[gpg]
+    format = ssh
+[commit]
+    gpgsign = true
+[tag]
+    gpgSign = true
 [color]
     ui = auto
     diff = auto
