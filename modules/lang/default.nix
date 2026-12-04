@@ -18,6 +18,7 @@
     ./rust
     ./shell
     ./toml
+    ./typescript
     ./xml
     ./yaml
   ];

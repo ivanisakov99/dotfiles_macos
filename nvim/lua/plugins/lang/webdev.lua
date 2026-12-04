@@ -10,4 +10,17 @@ return {
       },
     },
   },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      -- NOTE: Look into switching to `tsgo` if `vtsls` gets sluggish on projects.
+      servers = {
+        ---@type vim.lsp.Config
+        vtsls = {
+          ---@type lspconfig.settings.vtsls
+          settings = {},
+        },
+      },
+    },
+  },
 }
