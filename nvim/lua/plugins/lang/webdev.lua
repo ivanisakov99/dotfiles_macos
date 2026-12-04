@@ -6,6 +6,8 @@ return {
         "html_tags",
         "html",
 
+        "css",
+
         "javascript",
 
         "typescript",
