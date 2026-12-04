@@ -35,6 +35,19 @@ return {
                 variableTypes = { enabled = false },
               },
             },
+
+            vtsls = {
+              enableMoveToFileCodeAction = true,
+              autoUseWorkspaceTsdk = true,
+              experimental = {
+                completion = {
+                  enableServerSideFuzzyMatch = true,
+                },
+                maxInlayHintLength = 30,
+              },
+            },
+
+            ["js/ts"] = {},
           },
         },
       },
