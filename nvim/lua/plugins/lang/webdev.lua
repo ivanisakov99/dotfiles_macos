@@ -18,7 +18,24 @@ return {
         ---@type vim.lsp.Config
         vtsls = {
           ---@type lspconfig.settings.vtsls
-          settings = {},
+          settings = {
+            javascript = {},
+
+            typescript = {
+              updateImportsOnFileMove = { enabled = "always" },
+              suggest = {
+                completeFunctionCalls = true,
+              },
+              inlayHints = {
+                enumMemberValues = { enabled = true },
+                functionLikeReturnTypes = { enabled = true },
+                parameterNames = { enabled = "literals" },
+                parameterTypes = { enabled = true },
+                propertyDeclarationTypes = { enabled = true },
+                variableTypes = { enabled = false },
+              },
+            },
+          },
         },
       },
     },
