@@ -4,6 +4,9 @@
     # General
     coreutils
     findutils
+    # NOTE: Needed for resurrect-hook-post-save-all
+    gnused
+
     jq
     expect
     openssl
