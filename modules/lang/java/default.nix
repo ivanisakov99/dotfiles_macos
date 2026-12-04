@@ -4,6 +4,7 @@
     packages = with pkgs; [
       jdk
       gradle
+      ant
 
       jdt-language-server
       lombok
