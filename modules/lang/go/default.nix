@@ -5,9 +5,12 @@
       go
 
       gopls
+
       gofumpt
       # For `goimports`
       (lib.hiPrio gotools)
+
+      golangci-lint
     ];
   };
 }
