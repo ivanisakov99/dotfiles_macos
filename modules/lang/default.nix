@@ -21,5 +21,6 @@
     ./typescript
     ./xml
     ./yaml
+    ./zig
   ];
 }

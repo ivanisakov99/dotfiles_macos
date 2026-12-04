@@ -7,4 +7,17 @@ return {
       },
     },
   },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        zls = {
+          ---@type lspconfig.settings.zls
+          settings = {
+            zls = {},
+          },
+        },
+      },
+    },
+  },
 }
