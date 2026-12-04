@@ -3,7 +3,7 @@
 # post-save-all hook: rewrites `:opencode` entries in the resurrect save file
 # to `:opencode -s <SESSION_ID>` using the opencode SQLite database.
 
-OPENCODE_DB="$HOME/.local/share/opencode/opencode-stable.db"
+OPENCODE_DB="$HOME/.local/share/opencode/opencode.db"
 
 # Resolve resurrect directory (tmux option may contain ~)
 RESURRECT_DIR="$(tmux show-option -gqv @resurrect-dir 2>/dev/null)"

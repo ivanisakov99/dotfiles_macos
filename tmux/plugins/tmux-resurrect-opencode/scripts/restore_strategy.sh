@@ -7,7 +7,7 @@
 
 ORIGINAL_COMMAND="$1"
 DIRECTORY="$2"
-OPENCODE_DB="$HOME/.local/share/opencode/opencode-stable.db"
+OPENCODE_DB="$HOME/.local/share/opencode/opencode.db"
 
 _extract_session_id() {
     echo "$1" | grep -oE 'ses_[A-Za-z0-9]+'
