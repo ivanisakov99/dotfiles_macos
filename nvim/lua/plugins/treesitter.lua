@@ -8,7 +8,9 @@ return {
     opts_extend = { "ensure_installed" },
     lazy = false,
     opts = {
-      ensure_installed = {},
+      ensure_installed = {
+        "query",
+      },
     },
     config = function(_, opts)
       local TS = require("nvim-treesitter")
