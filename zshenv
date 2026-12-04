@@ -7,4 +7,6 @@ function exists() {
     # command -v "$1" 1>/dev/null 2>/dev/null
 }
 
+source "$HOME/.nix-profile/etc/profile.d/hm-session-vars.sh"
+
 # vim: filetype=zsh
