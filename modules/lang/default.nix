@@ -21,6 +21,7 @@
     ./terraform
     ./toml
     ./typescript
+    ./verilog
     ./xml
     ./yaml
     ./zig
