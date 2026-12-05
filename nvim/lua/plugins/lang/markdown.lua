@@ -76,13 +76,13 @@ return {
       enabled = false,
       render_modes = { "n" },
       html = {
-        enabled = false,
+        enabled = true,
       },
       latex = {
         enabled = true,
         converter = "latex2text",
         highlight = "RenderMarkdownMath",
-        position = "center", -- or 'above', 'below'
+        position = "center",
       },
     },
   },
