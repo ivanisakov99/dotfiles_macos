@@ -6,6 +6,7 @@
     ./dart
     ./docker
     ./go
+    ./helm
     ./java
     ./json
     ./kotlin
