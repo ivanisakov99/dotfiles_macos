@@ -18,6 +18,7 @@
     ./ruby
     ./rust
     ./shell
+    ./terraform
     ./toml
     ./typescript
     ./xml

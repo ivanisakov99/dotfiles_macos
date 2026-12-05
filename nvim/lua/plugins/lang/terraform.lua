@@ -8,4 +8,18 @@ return {
       },
     },
   },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        ---@type vim.lsp.Config
+        terraformls = {
+          ---@type lspconfig.settings.terraformls
+          settings = {
+            terraform = {},
+          },
+        },
+      },
+    },
+  },
 }

@@ -16,6 +16,7 @@
     ./packages
     ./programs
     ./ssh
+    ./terraform
     ./tmux
   ];
 }
