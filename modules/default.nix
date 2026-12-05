@@ -8,6 +8,7 @@
     ./gh
     ./git
     ./homebrew
+    ./kubernetes
     ./lang
     ./less
     ./nvim
