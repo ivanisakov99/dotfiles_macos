@@ -7,4 +7,15 @@ return {
       },
     },
   },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      ---@type vim.lsp.Config[]
+      servers = {
+        dockerls = {},
+
+        docker_compose_language_service = {},
+      },
+    },
+  },
 }
