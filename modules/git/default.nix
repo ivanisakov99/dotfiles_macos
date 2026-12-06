@@ -6,6 +6,8 @@
       git-lfs
 
       delta
+
+      pre-commit
     ];
 
     file = {
