@@ -28,4 +28,18 @@ return {
       },
     },
   },
+  {
+    "stevearc/conform.nvim",
+    opts = {
+      formatters = {
+        helmfmt = {
+          command = "helmfmt",
+          args = { "--files", "$FILENAME", "--stdout" },
+        },
+      },
+      formatters_by_ft = {
+        helm = { "helmfmt" },
+      },
+    },
+  },
 }
