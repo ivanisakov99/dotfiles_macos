@@ -5,6 +5,7 @@
     ./cmake
     ./dart
     ./docker
+    ./erlang
     ./go
     ./helm
     ./java
