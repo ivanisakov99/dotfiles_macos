@@ -17,6 +17,7 @@
     ./markdown
     ./nix
     ./node
+    ./php
     ./python
     ./ruby
     ./rust
