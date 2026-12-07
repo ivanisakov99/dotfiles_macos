@@ -21,6 +21,7 @@
     ./python
     ./ruby
     ./rust
+    ./scala
     ./shell
     ./terraform
     ./toml
